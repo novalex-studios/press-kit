@@ -4,7 +4,7 @@ Un voyage de survie narratif au tour par tour, en 1904-1905. Entassez du charbon
 
 **La bataille finale est déjà perdue dans les livres d’histoire. Les sept mois qui la précèdent sont à vous.**
 
-En 1904, la Russie a envoyé ses navires de guerre de la Baltique à l’autre bout du monde pour combattre le Japon. Cette escadre, vous la commandez pendant 224 jours et treize étapes, de la Baltique au détroit de Tsushima. Avant chaque étape, vous consultez la carte, le niveau des soutes et le moral des équipages. Puis vous donnez à l’escadre une instruction permanente et vous prenez la mer. La météo, les ports neutres et vos propres équipages ont alors leur mot à dire, et l’étape suivante repart de ce qu’il reste de l’escadre.
+En 1904, la Russie a envoyé ses navires de guerre de la Baltique à l’autre bout du monde pour combattre le Japon. Vous commandez la IIe escadre du Pacifique pendant 224 jours et treize étapes, de la Baltique au détroit de Tsushima. Avant chaque étape, vous consultez la carte, le niveau des soutes et le moral des équipages. Puis vous donnez à l’escadre une instruction permanente et vous prenez la mer. La météo, les ports neutres et vos propres équipages ont alors leur mot à dire, et l’étape suivante repart de ce qu’il reste de l’escadre.
 
 ## La bataille se joue en chemin
 
@@ -20,7 +20,7 @@ Entassez du charbon sur les ponts et l’escadre pourra atteindre Dakar même si
 
 ## Une instruction permanente par étape
 
-« En avant toute » ou « Tenir son poste ». « Exercice au canon » ou « Ménager les équipages ». « Feux éteints » ou « Marche régulière ». L’instruction choisie vaut jusqu’à l’étape suivante. Charbon, moral, entraînement au tir, salissure des coques et cohésion pèsent les uns sur les autres, si bien que lorsque l’un fléchit, les autres ont tendance à suivre. Pour les jours les plus sombres, il vous reste quelques mesures de dernier recours, comme une ration de vodka ou une nouvelle que l’on cache aux postes d’équipage. Chacune ne sert qu’une fois, puis elle est perdue pour le reste du voyage.
+« En avant toute » ou « Tenir son poste ». « Exercice au canon » ou « Ménager les équipages ». « Feux éteints » ou « Marche régulière ». L’instruction choisie vaut jusqu’à l’étape suivante. Charbon, moral, entraînement au tir, salissure des coques et cohésion pèsent les uns sur les autres, si bien que lorsque l’un fléchit, les autres ont tendance à suivre. Pour les jours les plus sombres, il vous reste quelques mesures de dernier recours, comme une ration de vodka ou un office divin. Chacune ne sert qu’une ou deux fois, puis il faut s’en passer jusqu’à la fin du voyage.
 
 Chaque voyage porte un numéro. Donnez le vôtre à un ami, et il aura la même météo, les mêmes avaries et les mêmes événements.
 

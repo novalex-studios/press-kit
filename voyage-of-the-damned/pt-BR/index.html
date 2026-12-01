@@ -156,6 +156,9 @@
   --journal-plate-line: rgba(43, 29, 18, 0.35);
   --journal-plate-card-stock: #efe4c9;
   --journal-plate-newsprint: #e3dccb;
+  --journal-plate-shared-portrait-width: 70%;
+  --journal-plate-codex-width: 85%;
+  --journal-crisis-note-gap: 0.25rem;
   --journal-tracking-latin: normal;
   --journal-tracking-zh: 0.04em;
   --journal-tracking-ja: 0.02em;
@@ -300,9 +303,14 @@
   --journal-art-desk-bleach: saturate(0.62) brightness(1.22) sepia(0.12);
   --journal-art-letter-paper: image-set(url('/images/textures/letter-paper.webp') 1x, url('/images/textures/letter-paper@2x.webp') 2x);
   --journal-art-letter-paper-base: #efe6cf;
-  --journal-art-letter-laid-base: #e9dac0;
+  --journal-art-letter-laid-base: #ebd8ba;
   --journal-art-letter-laid: rgba(90, 70, 40, 0.035);
-  --journal-art-letter-chain: rgba(90, 70, 40, 0.06);
+  --journal-art-letter-chain: rgba(100, 72, 40, 0.06);
+  --journal-art-letter-chain-pitch: 22mm;
+  --journal-art-letter-fibre-coarse-size: 1280px;
+  --journal-art-letter-ink-take-up: linear-gradient(90deg, #000 0%, rgba(0,0,0,0.9) 20%, rgba(0,0,0,0.72) 48%, rgba(0,0,0,0.5) 82%, #000 86%, rgba(0,0,0,0.88) 100%), linear-gradient(167deg, rgba(0,0,0,0.8) 0%, #000 31%, rgba(0,0,0,0.85) 58%, #000 77%, rgba(0,0,0,0.78) 100%);
+  --journal-art-letter-ink-take-up-size: 7em 100%, 100% 23em;
+  --journal-art-letter-ink-feather: 0 0 0.6px currentColor, 0.2px 0.3px 1.4px color-mix(in srgb, currentColor 22%, transparent);
   --journal-art-prop-shadow: rgba(0, 0, 0, 0.6);
   --journal-art-prop-lift: drop-shadow(-7px 10px 7px rgba(0, 0, 0, 0.65));
   --journal-art-cover-shade: rgba(0, 0, 0, 0.55);
@@ -936,7 +944,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Desenvolvedora</dt><dd>Novalex Studios</dd>
 <dt>Publicadora</dt><dd>Novalex Studios (publicação própria)</dd>
 <dt>Fundação / sede</dt><dd>2026 · Suíça</dd>
-<dt>Data de lançamento / status</dt><dd>Playtest gratuito agora no Steam · Demo em 1º de dez. de 2026 · Lançamento completo em 2027</dd>
+<dt>Data de lançamento / status</dt><dd>Playtest gratuito agora no Steam · Demo em 10 de dez. de 2026 · Lançamento completo em 2027</dd>
 <dt>Plataformas</dt><dd>Windows, Linux, macOS</dd>
 <dt>Idiomas</dt><dd>17 idiomas</dd>
 <dt>Gênero</dt><dd>Sobrevivência narrativa histórica por turnos</dd>
@@ -944,7 +952,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/?utm_source=press-kit&amp;utm_content=pt-BR">https://store.steampowered.com/app/5504620/</a></dd>
 <dt>itch.io</dt><dd><a href="https://novalex-studios.itch.io/voyage-of-the-damned">https://novalex-studios.itch.io/voyage-of-the-damned</a></dd>
 <dt>YouTube</dt><dd><a href="https://www.youtube.com/@NovalexStudios">https://www.youtube.com/@NovalexStudios</a></dd>
-<dt>Steam Playtest</dt><dd><a href="https://store.steampowered.com/app/5505410/">Steam Playtest</a></dd>
+<dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/">Steam</a></dd>
 </dl>
 </section>
 <section>
@@ -957,7 +965,7 @@ a:hover { color: var(--colors-accent-base); }
 <h2>Sobre o jogo</h2>
 <p><strong>A batalha final já está perdida nos livros de história. Os sete meses que a antecedem são seus.</strong></p>
 
-<p>Em 1904, a Rússia mandou seus navios de guerra atravessarem meio mundo para enfrentar o Japão. Por 224 dias e treze etapas, do Báltico ao Estreito de Tsushima, o comando dessa esquadra é seu. Antes de cada etapa, você confere a carta náutica e a provisão de carvão e avalia o ânimo das tripulações. Depois define uma única ordem permanente e se faz ao mar. O clima, os portos neutros e suas próprias tripulações dão a resposta, e a etapa seguinte começa com o que sobrou.</p>
+<p>Em 1904, a Rússia mandou seus navios de guerra do Báltico atravessarem meio mundo para enfrentar o Japão. Por 224 dias e treze etapas, do Báltico ao Estreito de Tsushima, o comando da Segunda Esquadra do Pacífico é seu. Antes de cada etapa, você confere a carta náutica e a provisão de carvão e avalia o ânimo das tripulações. Depois define uma única ordem permanente e se faz ao mar. O clima, os portos neutros e suas próprias tripulações reagem, e a etapa seguinte começa com o que sobrou.</p>
 
 <h2>A batalha se decide pelo caminho</h2>
 
@@ -973,13 +981,13 @@ a:hover { color: var(--colors-accent-base); }
 
 <h2>Uma ordem permanente por etapa</h2>
 
-<p>Forçar a Marcha ou Manter a Formatura. Exercitar a Artilharia ou Poupar as Guarnições. Navegar às Escuras ou Marcha Regular. A ordem escolhida vale até a etapa seguinte. Carvão, moral, treino de artilharia, incrustação dos cascos e coesão estão amarrados uns aos outros: quando um cai, costuma arrastar os demais. Para os piores dias, você ainda pode lançar mão de alguns expedientes extremos, como uma ração de vodca ou uma notícia mantida longe da marinhagem. Cada um só funciona uma vez; depois, não volta mais nesta viagem.</p>
+<p>Forçar a Marcha ou Manter a Formatura. Exercitar a Artilharia ou Poupar as Guarnições. Navegar às Escuras ou Marcha Regular. A ordem escolhida vale até a etapa seguinte. Carvão, moral, treino de artilharia, incrustação dos cascos e coesão estão amarrados uns aos outros: quando um cai, costuma arrastar os demais. Para os piores dias, você ainda pode lançar mão de alguns expedientes extremos, como uma ração de vodca ou um ofício religioso. Cada um serve uma ou duas vezes; depois, não volta mais nesta viagem.</p>
 
 <p>Toda viagem tem um número. Passe o seu a um amigo, e ele terá o mesmo clima, as mesmas avarias e os mesmos eventos.</p>
 
 <h2>Escolhas que mudam a rota</h2>
 
-<p>Em Tânger, você pode mandar os navios de menor calado por Suez ou manter toda a esquadra unida, contornando o Cabo da Boa Esperança. Em Madagascar, pode esperar os reforços de Nebogatov ou zarpar sem eles. No fim, você escolhe seu estreito: o Estreito da Coreia, o de La Pérouse ou o de Tsugaru.</p>
+<p>Em Tânger, você pode mandar os navios menores e de menor calado pelo Canal de Suez ou manter toda a esquadra unida, contornando o Cabo da Boa Esperança. Em Madagascar, pode esperar os reforços de Nebogatov ou zarpar sem eles. No fim, você escolhe seu estreito: o Estreito da Coreia, o de La Pérouse ou o de Tsugaru.</p>
 
 <h2>As cartas do engenheiro-chefe</h2>
 

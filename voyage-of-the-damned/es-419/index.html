@@ -156,6 +156,9 @@
   --journal-plate-line: rgba(43, 29, 18, 0.35);
   --journal-plate-card-stock: #efe4c9;
   --journal-plate-newsprint: #e3dccb;
+  --journal-plate-shared-portrait-width: 70%;
+  --journal-plate-codex-width: 85%;
+  --journal-crisis-note-gap: 0.25rem;
   --journal-tracking-latin: normal;
   --journal-tracking-zh: 0.04em;
   --journal-tracking-ja: 0.02em;
@@ -300,9 +303,14 @@
   --journal-art-desk-bleach: saturate(0.62) brightness(1.22) sepia(0.12);
   --journal-art-letter-paper: image-set(url('/images/textures/letter-paper.webp') 1x, url('/images/textures/letter-paper@2x.webp') 2x);
   --journal-art-letter-paper-base: #efe6cf;
-  --journal-art-letter-laid-base: #e9dac0;
+  --journal-art-letter-laid-base: #ebd8ba;
   --journal-art-letter-laid: rgba(90, 70, 40, 0.035);
-  --journal-art-letter-chain: rgba(90, 70, 40, 0.06);
+  --journal-art-letter-chain: rgba(100, 72, 40, 0.06);
+  --journal-art-letter-chain-pitch: 22mm;
+  --journal-art-letter-fibre-coarse-size: 1280px;
+  --journal-art-letter-ink-take-up: linear-gradient(90deg, #000 0%, rgba(0,0,0,0.9) 20%, rgba(0,0,0,0.72) 48%, rgba(0,0,0,0.5) 82%, #000 86%, rgba(0,0,0,0.88) 100%), linear-gradient(167deg, rgba(0,0,0,0.8) 0%, #000 31%, rgba(0,0,0,0.85) 58%, #000 77%, rgba(0,0,0,0.78) 100%);
+  --journal-art-letter-ink-take-up-size: 7em 100%, 100% 23em;
+  --journal-art-letter-ink-feather: 0 0 0.6px currentColor, 0.2px 0.3px 1.4px color-mix(in srgb, currentColor 22%, transparent);
   --journal-art-prop-shadow: rgba(0, 0, 0, 0.6);
   --journal-art-prop-lift: drop-shadow(-7px 10px 7px rgba(0, 0, 0, 0.65));
   --journal-art-cover-shade: rgba(0, 0, 0, 0.55);
@@ -936,7 +944,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Desarrollador</dt><dd>Novalex Studios</dd>
 <dt>Editor</dt><dd>Novalex Studios (autoedición)</dd>
 <dt>Fundación / sede</dt><dd>2026 · Suiza</dd>
-<dt>Fecha de lanzamiento / estado</dt><dd>Playtest gratuito ya disponible en Steam · Demo el 1 de diciembre de 2026 · Lanzamiento completo en 2027</dd>
+<dt>Fecha de lanzamiento / estado</dt><dd>Playtest gratuito ya disponible en Steam · Demo el 10 de diciembre de 2026 · Lanzamiento completo en 2027</dd>
 <dt>Plataformas</dt><dd>Windows, Linux, macOS</dd>
 <dt>Idiomas</dt><dd>17 idiomas</dd>
 <dt>Género</dt><dd>Supervivencia narrativa histórica por turnos</dd>
@@ -944,7 +952,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/?utm_source=press-kit&amp;utm_content=es-419">https://store.steampowered.com/app/5504620/</a></dd>
 <dt>itch.io</dt><dd><a href="https://novalex-studios.itch.io/voyage-of-the-damned">https://novalex-studios.itch.io/voyage-of-the-damned</a></dd>
 <dt>YouTube</dt><dd><a href="https://www.youtube.com/@NovalexStudios">https://www.youtube.com/@NovalexStudios</a></dd>
-<dt>Steam Playtest</dt><dd><a href="https://store.steampowered.com/app/5505410/">Steam Playtest</a></dd>
+<dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/">Steam</a></dd>
 </dl>
 </section>
 <section>
@@ -955,17 +963,17 @@ a:hover { color: var(--colors-accent-base); }
 </section>
 <section>
 <h2>Sobre el juego</h2>
-<p><strong>La batalla final ya está perdida en los libros de historia. Los siete meses que la preceden son tuyos.</strong></p>
+<p><strong>La historia ya dio por perdida la batalla final. Los siete meses que la preceden son tuyos.</strong></p>
 
-<p>En 1904, Rusia envió sus buques de guerra del Báltico al otro lado del mundo para enfrentarse a Japón. Durante 224 días y trece etapas, esa escuadra está bajo tu mando, desde el Báltico hasta el estrecho de Tsushima. Antes de cada etapa estudias la carta náutica, las existencias de carbón y el ánimo de las dotaciones. Después fijas una sola orden permanente y te haces a la mar. A eso responden el tiempo, los puertos neutrales y tus propias tripulaciones, y la siguiente etapa arranca con lo que haya quedado.</p>
+<p>En 1904, Rusia envió sus buques de guerra del Báltico al otro lado del mundo para enfrentarse a Japón. Durante 224 días y trece etapas, la Segunda Escuadra del Pacífico está bajo tu mando, desde el Báltico hasta el estrecho de Tsushima. Antes de cada etapa estudias la carta náutica, las existencias de carbón y el ánimo de las dotaciones. Después fijas una sola orden permanente y te haces a la mar. El tiempo, los puertos neutrales y tus propias tripulaciones dan su respuesta, y la siguiente etapa arranca con lo que haya quedado.</p>
 
 <h2>La batalla se decide en la travesía</h2>
 
-<p>No hay combate táctico. Tsushima es una escena clave guionizada, con un puñado de decisiones del almirante, y la decide la escuadra que lleves. La ganas o la pierdes en las escalas de carboneo y en los fondeaderos, mucho antes de llegar al estrecho.</p>
+<p>No hay combate táctico. Tsushima es una secuencia ya escrita, con un puñado de decisiones del almirante, y quien la decide es la escuadra que lleves hasta allí. La ganas o la pierdes en las escalas de carboneo y en los fondeaderos, mucho antes de llegar al estrecho.</p>
 
 <h2>Cómo puede terminar</h2>
 
-<p>San Petersburgo puede relevarte del mando antes de que llegues al estrecho. Si pierdes la batalla, la escuadra perece allí. Si sobrevives a la derrota, te espera el cautiverio o un consejo de guerra. El veredicto cuenta los buques capitales que hayas logrado hacer pasar por el estrecho.</p>
+<p>San Petersburgo puede relevarte del mando antes de que llegues al estrecho. Si pierdes la batalla, la escuadra perece allí. Si sobrevives a la derrota, te esperan el cautiverio o un consejo de guerra. El veredicto cuenta los acorazados que consigas hacer pasar.</p>
 
 <h2>Un ejemplo de decisión</h2>
 
@@ -973,7 +981,7 @@ a:hover { color: var(--colors-accent-base); }
 
 <h2>Una orden permanente para cada etapa</h2>
 
-<p>Avante a toda máquina o Mantener la formación. Ejercicios de artillería o Cuidado de las dotaciones. Navegación a oscuras o Marcha regular. La orden que elijas rige hasta la siguiente etapa. El carbón, la moral, el adiestramiento artillero, las incrustaciones del casco y la cohesión están encadenados entre sí: cuando uno empeora, suele arrastrar a los demás. Para los peores días cuentas con unas pocas medidas de último recurso, como una ración de vodka o noticias que se ocultan a la marinería. Cada una sirve una sola vez y ya no vuelve en toda la travesía.</p>
+<p>Avante a toda máquina o Mantener la formación. Ejercicios de artillería o Cuidado de las dotaciones. Navegación a oscuras o Marcha regular. La orden que elijas rige hasta la siguiente etapa. El carbón, la moral, el adiestramiento artillero, las incrustaciones del casco y la cohesión tiran unos de otros: cuando uno empeora, suele arrastrar a los demás. Para los peores días cuentas con unas pocas medidas de último recurso, como una ración de vodka o un oficio religioso. Cada una puede usarse una o dos veces y, después, se pierde por el resto de la travesía.</p>
 
 <p>Cada travesía tiene un número. Dale el tuyo a un amigo y tendrá el mismo estado del tiempo, las mismas averías y los mismos sucesos.</p>
 
@@ -987,7 +995,7 @@ a:hover { color: var(--colors-accent-base); }
 
 <h2>La historia real y las licencias del juego</h2>
 
-<p>La ruta, los buques, las fechas y los desastres son históricos: el incidente del Dogger Bank, la larga espera en aguas de Madagascar, los viejos buques de Nebogátov que alcanzan a la escuadra frente a Indochina. Cada suceso escrito para el juego está etiquetado como histórico, plausible o contrafáctico, y cada suceso histórico cita sus fuentes. Las láminas de los buques provienen de libros y fotografías de época; todas son de dominio público y figuran en los créditos del juego.</p>
+<p>La ruta, los buques, las fechas y los desastres son históricos: la noche de Dogger Bank, la larga espera en aguas de Madagascar, los viejos buques de Nebogátov que alcanzan a la escuadra frente a Indochina. Cada suceso escrito para el juego está etiquetado como histórico, plausible o contrafáctico, y cada suceso histórico cita sus fuentes. Las láminas de los buques provienen de libros y fotografías de época; todas son de dominio público y figuran en los créditos del juego.</p>
 
 <h2>Honor a quien honor merece</h2>
 

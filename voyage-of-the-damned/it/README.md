@@ -4,11 +4,11 @@ Un viaggio narrativo di sopravvivenza a turni, ambientato nel 1904-05. Stipa car
 
 **La battaglia finale è già persa nei libri di storia. I sette mesi che la precedono sono tuoi.**
 
-Nel 1904 la Russia spedì le navi da guerra del Baltico a mezzo mondo di distanza per combattere il Giappone. Al comando di quella squadra ci sei tu: 224 giorni e tredici tappe, dal Baltico allo Stretto di Tsushima. Prima di ogni tappa consulti la carta nautica, controlli la scorta di carbone e sondi l'umore degli equipaggi. Poi fissi un ordine permanente e prendi il mare. Il meteo, i porti neutrali e i tuoi stessi equipaggi dicono la loro, e la tappa successiva riparte da ciò che resta.
+Nel 1904 la Russia spedì le navi da guerra del Baltico a mezzo mondo di distanza per combattere il Giappone. Al comando della Seconda Squadra del Pacifico ci sei tu: 224 giorni e tredici tappe, dal Baltico allo Stretto di Tsushima. Prima di ogni tappa consulti la carta nautica, controlli la scorta di carbone e sondi l'umore degli equipaggi. Poi fissi un ordine permanente e prendi il mare. Il meteo, i porti neutrali e i tuoi stessi equipaggi dicono la loro, e la tappa successiva riparte da ciò che resta.
 
 ## La battaglia si decide durante la traversata
 
-Non c'è combattimento tattico. Tsushima è una scena chiave prestabilita, con una manciata di scelte dell'ammiraglio, e a deciderne l'esito è la squadra che porti fin lì. La vinci o la perdi nelle soste per fare carbone e negli ancoraggi, molto prima di arrivare allo stretto.
+Non c'è combattimento tattico. Tsushima è una scena chiave prestabilita, con una manciata di scelte dell'ammiraglio, e a deciderne l'esito è la squadra che porti fin lì. La battaglia la vinci o la perdi nelle soste per fare carbone e negli ancoraggi, molto prima di arrivare allo stretto.
 
 ## Come può finire
 
@@ -20,7 +20,7 @@ Accumula carbone sui ponti e la squadra può raggiungere Dakar anche se le carbo
 
 ## Un ordine permanente per ogni tappa
 
-«Avanti a tutta forza» o «Navigare di conserva». «Esercitazioni al tiro» o «Riguardo agli equipaggi». «Navigazione oscurata» o «Traversata regolare». L'ordine che scegli resta in vigore fino alla tappa successiva. Carbone, morale, addestramento al tiro, incrostazione delle carene e coesione si influenzano a vicenda: quando uno cede, tende a trascinarsi dietro anche gli altri. Per i giorni peggiori hai qualche rimedio estremo, come una razione di vodka o notizie tenute nascoste alla bassa forza. Ognuno funziona una volta sola, poi è perso per il resto del viaggio.
+«Avanti a tutta forza» o «Navigare di conserva». «Esercitazioni al tiro» o «Riguardo agli equipaggi». «Navigazione oscurata» o «Traversata regolare». L'ordine che scegli resta in vigore fino alla tappa successiva. Carbone, morale, addestramento al tiro, incrostazione delle carene e coesione si influenzano a vicenda: quando uno cede, tende a trascinarsi dietro anche gli altri. Per i giorni peggiori hai qualche rimedio estremo, come una razione di vodka o una funzione religiosa. Ciascuno si può usare una o due volte, poi è esaurito per il resto del viaggio.
 
 Ogni viaggio ha un numero. Passa il tuo a un amico e troverà lo stesso meteo, gli stessi guasti e gli stessi eventi.
 

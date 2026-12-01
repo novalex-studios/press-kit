@@ -156,6 +156,9 @@
   --journal-plate-line: rgba(43, 29, 18, 0.35);
   --journal-plate-card-stock: #efe4c9;
   --journal-plate-newsprint: #e3dccb;
+  --journal-plate-shared-portrait-width: 70%;
+  --journal-plate-codex-width: 85%;
+  --journal-crisis-note-gap: 0.25rem;
   --journal-tracking-latin: normal;
   --journal-tracking-zh: 0.04em;
   --journal-tracking-ja: 0.02em;
@@ -300,9 +303,14 @@
   --journal-art-desk-bleach: saturate(0.62) brightness(1.22) sepia(0.12);
   --journal-art-letter-paper: image-set(url('/images/textures/letter-paper.webp') 1x, url('/images/textures/letter-paper@2x.webp') 2x);
   --journal-art-letter-paper-base: #efe6cf;
-  --journal-art-letter-laid-base: #e9dac0;
+  --journal-art-letter-laid-base: #ebd8ba;
   --journal-art-letter-laid: rgba(90, 70, 40, 0.035);
-  --journal-art-letter-chain: rgba(90, 70, 40, 0.06);
+  --journal-art-letter-chain: rgba(100, 72, 40, 0.06);
+  --journal-art-letter-chain-pitch: 22mm;
+  --journal-art-letter-fibre-coarse-size: 1280px;
+  --journal-art-letter-ink-take-up: linear-gradient(90deg, #000 0%, rgba(0,0,0,0.9) 20%, rgba(0,0,0,0.72) 48%, rgba(0,0,0,0.5) 82%, #000 86%, rgba(0,0,0,0.88) 100%), linear-gradient(167deg, rgba(0,0,0,0.8) 0%, #000 31%, rgba(0,0,0,0.85) 58%, #000 77%, rgba(0,0,0,0.78) 100%);
+  --journal-art-letter-ink-take-up-size: 7em 100%, 100% 23em;
+  --journal-art-letter-ink-feather: 0 0 0.6px currentColor, 0.2px 0.3px 1.4px color-mix(in srgb, currentColor 22%, transparent);
   --journal-art-prop-shadow: rgba(0, 0, 0, 0.6);
   --journal-art-prop-lift: drop-shadow(-7px 10px 7px rgba(0, 0, 0, 0.65));
   --journal-art-cover-shade: rgba(0, 0, 0, 0.55);
@@ -936,7 +944,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Developer</dt><dd>Novalex Studios</dd>
 <dt>Publisher</dt><dd>Novalex Studios (self-published)</dd>
 <dt>Founded / based</dt><dd>2026 · Switzerland</dd>
-<dt>Release date / status</dt><dd>Playtest free on Steam now · Demo 1 Dec 2026 · Full release 2027</dd>
+<dt>Release date / status</dt><dd>Playtest free on Steam now · Demo 10 Dec 2026 · Full release 2027</dd>
 <dt>Platforms</dt><dd>Windows, Linux, macOS</dd>
 <dt>Languages</dt><dd>17 languages</dd>
 <dt>Genre</dt><dd>Turn-based historical narrative survival</dd>
@@ -944,7 +952,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/?utm_source=press-kit&amp;utm_content=en">https://store.steampowered.com/app/5504620/</a></dd>
 <dt>itch.io</dt><dd><a href="https://novalex-studios.itch.io/voyage-of-the-damned">https://novalex-studios.itch.io/voyage-of-the-damned</a></dd>
 <dt>YouTube</dt><dd><a href="https://www.youtube.com/@NovalexStudios">https://www.youtube.com/@NovalexStudios</a></dd>
-<dt>Steam Playtest</dt><dd><a href="https://store.steampowered.com/app/5505410/">Steam Playtest</a></dd>
+<dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/">Steam</a></dd>
 </dl>
 </section>
 <section>
@@ -957,7 +965,7 @@ a:hover { color: var(--colors-accent-base); }
 <h2>About the game</h2>
 <p><strong>The battle at the end is already lost in the history books. The seven months before it are yours.</strong></p>
 
-<p>In 1904 Russia sent its Baltic warships halfway round the world to fight Japan. You command that squadron for 224 days and thirteen legs, from the Baltic to the Strait of Tsushima. Before each leg you read the chart, the coal figure and the mood of the crews. Then you set one standing order and put to sea. The weather, the neutral ports and your own crews answer, and the next leg starts from whatever is left.</p>
+<p>In 1904 Russia sent its Baltic warships halfway round the world to fight Japan. You command the Second Pacific Squadron for 224 days and thirteen legs, from the Baltic to the Strait of Tsushima. Before each leg you read the chart, the coal figure and the mood of the crews. Then you set one standing order and put to sea. The weather, the neutral ports and your own crews answer, and the next leg starts from whatever is left.</p>
 
 <h2>The battle is decided on the way</h2>
 
@@ -973,7 +981,7 @@ a:hover { color: var(--colors-accent-base); }
 
 <h2>One standing order for each leg</h2>
 
-<p>Press On or Keep Station. Exercise the Guns or Husband the Crews. Run Dark or Steady Passage. The order you pick holds until the next leg. Coal, morale, gunnery training, hull fouling and cohesion pull on one another, so a slip in one tends to drag the others down. For the worst days you have a few last resorts, such as a vodka ration or news kept from the lower decks. Each one works once, and then it&#39;s gone for the voyage.</p>
+<p>Press On or Keep Station. Exercise the Guns or Husband the Crews. Run Dark or Steady Passage. The order you pick holds until the next leg. Coal, morale, gunnery training, hull fouling and cohesion pull on one another, so a slip in one tends to drag the others down. For the worst days you have a few last resorts, such as a vodka ration or a divine service. Each can be used once or twice, and then it&#39;s gone for the voyage.</p>
 
 <p>Every voyage has a number. Give a friend yours, and they get the same weather, breakdowns and events.</p>
 

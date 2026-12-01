@@ -156,6 +156,9 @@
   --journal-plate-line: rgba(43, 29, 18, 0.35);
   --journal-plate-card-stock: #efe4c9;
   --journal-plate-newsprint: #e3dccb;
+  --journal-plate-shared-portrait-width: 70%;
+  --journal-plate-codex-width: 85%;
+  --journal-crisis-note-gap: 0.25rem;
   --journal-tracking-latin: normal;
   --journal-tracking-zh: 0.04em;
   --journal-tracking-ja: 0.02em;
@@ -300,9 +303,14 @@
   --journal-art-desk-bleach: saturate(0.62) brightness(1.22) sepia(0.12);
   --journal-art-letter-paper: image-set(url('/images/textures/letter-paper.webp') 1x, url('/images/textures/letter-paper@2x.webp') 2x);
   --journal-art-letter-paper-base: #efe6cf;
-  --journal-art-letter-laid-base: #e9dac0;
+  --journal-art-letter-laid-base: #ebd8ba;
   --journal-art-letter-laid: rgba(90, 70, 40, 0.035);
-  --journal-art-letter-chain: rgba(90, 70, 40, 0.06);
+  --journal-art-letter-chain: rgba(100, 72, 40, 0.06);
+  --journal-art-letter-chain-pitch: 22mm;
+  --journal-art-letter-fibre-coarse-size: 1280px;
+  --journal-art-letter-ink-take-up: linear-gradient(90deg, #000 0%, rgba(0,0,0,0.9) 20%, rgba(0,0,0,0.72) 48%, rgba(0,0,0,0.5) 82%, #000 86%, rgba(0,0,0,0.88) 100%), linear-gradient(167deg, rgba(0,0,0,0.8) 0%, #000 31%, rgba(0,0,0,0.85) 58%, #000 77%, rgba(0,0,0,0.78) 100%);
+  --journal-art-letter-ink-take-up-size: 7em 100%, 100% 23em;
+  --journal-art-letter-ink-feather: 0 0 0.6px currentColor, 0.2px 0.3px 1.4px color-mix(in srgb, currentColor 22%, transparent);
   --journal-art-prop-shadow: rgba(0, 0, 0, 0.6);
   --journal-art-prop-lift: drop-shadow(-7px 10px 7px rgba(0, 0, 0, 0.65));
   --journal-art-cover-shade: rgba(0, 0, 0, 0.55);
@@ -936,7 +944,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>開發商</dt><dd>Novalex Studios</dd>
 <dt>發行商</dt><dd>Novalex Studios（自行發行）</dd>
 <dt>成立／所在地</dt><dd>2026年成立，位於瑞士</dd>
-<dt>上市日期／狀態</dt><dd>Steam免費遊戲測試現正開放；試玩版2026年12月1日推出；正式版2027年上市</dd>
+<dt>上市日期／狀態</dt><dd>Steam免費遊戲測試現正開放；試玩版2026年12月10日推出；正式版2027年上市</dd>
 <dt>平台</dt><dd>Windows、Linux、macOS</dd>
 <dt>語言</dt><dd>17種語言</dd>
 <dt>類型</dt><dd>回合制歷史敘事生存遊戲</dd>
@@ -944,7 +952,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/?utm_source=press-kit&amp;utm_content=zh-Hant">https://store.steampowered.com/app/5504620/</a></dd>
 <dt>itch.io</dt><dd><a href="https://novalex-studios.itch.io/voyage-of-the-damned">https://novalex-studios.itch.io/voyage-of-the-damned</a></dd>
 <dt>YouTube</dt><dd><a href="https://www.youtube.com/@NovalexStudios">https://www.youtube.com/@NovalexStudios</a></dd>
-<dt>Steam Playtest</dt><dd><a href="https://store.steampowered.com/app/5505410/">Steam Playtest</a></dd>
+<dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/">Steam</a></dd>
 </dl>
 </section>
 <section>
@@ -957,7 +965,7 @@ a:hover { color: var(--colors-accent-base); }
 <h2>遊戲簡介</h2>
 <p><strong>航程盡頭的那場海戰，史書早已寫下敗局。而此前的七個月，由你執掌。</strong></p>
 
-<p>1904年，俄國派出波羅的海的軍艦，遠渡半個地球去與日本交戰。你將統率這支分艦隊，從波羅的海駛向朝鮮海峽，歷時224天、十三個航段。每個航段啟程前，你查看海圖、煤炭存量與各艦軍心，然後擇定一道常令，起錨出海。天氣、中立港口與麾下官兵各有反應；下一個航段，就從剩下的家底起步。</p>
+<p>1904年，俄國派出波羅的海的軍艦，遠渡半個地球去與日本交戰。你將統率第二太平洋分艦隊，從波羅的海駛向朝鮮海峽，歷時224天、十三個航段。每個航段啟程前，你查看海圖、煤炭存量與各艦軍心，然後擇定一道常令，起錨出海。天氣、中立港口與麾下官兵各有反應；下一個航段，就從剩下的家底起步。</p>
 
 <h2>勝負決於途中</h2>
 
@@ -965,7 +973,7 @@ a:hover { color: var(--colors-accent-base); }
 
 <h2>可能的結局</h2>
 
-<p>你還沒抵達海峽，聖彼得堡就可能解除你的指揮權。輸掉海戰，分艦隊便葬身海峽；你若在敗仗中生還，等著你的不是俘虜生涯，便是軍法審判。最終的裁決，看的是你帶著闖過去的主力艦有幾艘。</p>
+<p>你還沒抵達海峽，聖彼得堡就可能解除你的指揮權。輸掉海戰，分艦隊便葬身海峽；你若在敗仗中生還，等著你的不是俘虜生涯，便是軍法審判。最終的裁決，看的是你帶過海峽的主力艦有幾艘。</p>
 
 <h2>舉一個抉擇為例</h2>
 
@@ -973,7 +981,7 @@ a:hover { color: var(--colors-accent-base); }
 
 <h2>每個航段，一道常令</h2>
 
-<p>「全速兼程」還是「保持編隊」？「勤練砲術」還是「體恤官兵」？「隱跡航行」還是「穩健航行」？你選定的常令，一直有效到下一個航段。煤炭、士氣、砲術操練、船底附著與凝聚力彼此牽動，一項惡化，往往連帶拖垮其餘各項。到了最難熬的日子，你還有幾招權宜之計，例如發一份伏特加配給，或把某則消息瞞著水兵。每一招只能用一次，用過之後，這趟遠航裡便再也沒有了。</p>
+<p>「全速兼程」還是「保持編隊」？「勤練砲術」還是「體恤官兵」？「隱跡航行」還是「穩健航行」？你選定的常令，一直有效到下一個航段。煤炭、士氣、砲術操練、船底附著與凝聚力彼此牽動，一項惡化，往往連帶拖垮其餘各項。到了最難熬的日子，你還有幾招權宜之計，例如發一份伏特加配給，或舉行一場祈禱禮拜。每一招只能用上一兩次，用完之後，這趟遠航裡便再也沒有了。</p>
 
 <p>每趟遠航都有自己的每日令號。把你的令號告訴朋友，對方遇上的天氣、故障與事件，便與你的一模一樣。</p>
 

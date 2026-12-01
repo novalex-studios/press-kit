@@ -156,6 +156,9 @@
   --journal-plate-line: rgba(43, 29, 18, 0.35);
   --journal-plate-card-stock: #efe4c9;
   --journal-plate-newsprint: #e3dccb;
+  --journal-plate-shared-portrait-width: 70%;
+  --journal-plate-codex-width: 85%;
+  --journal-crisis-note-gap: 0.25rem;
   --journal-tracking-latin: normal;
   --journal-tracking-zh: 0.04em;
   --journal-tracking-ja: 0.02em;
@@ -300,9 +303,14 @@
   --journal-art-desk-bleach: saturate(0.62) brightness(1.22) sepia(0.12);
   --journal-art-letter-paper: image-set(url('/images/textures/letter-paper.webp') 1x, url('/images/textures/letter-paper@2x.webp') 2x);
   --journal-art-letter-paper-base: #efe6cf;
-  --journal-art-letter-laid-base: #e9dac0;
+  --journal-art-letter-laid-base: #ebd8ba;
   --journal-art-letter-laid: rgba(90, 70, 40, 0.035);
-  --journal-art-letter-chain: rgba(90, 70, 40, 0.06);
+  --journal-art-letter-chain: rgba(100, 72, 40, 0.06);
+  --journal-art-letter-chain-pitch: 22mm;
+  --journal-art-letter-fibre-coarse-size: 1280px;
+  --journal-art-letter-ink-take-up: linear-gradient(90deg, #000 0%, rgba(0,0,0,0.9) 20%, rgba(0,0,0,0.72) 48%, rgba(0,0,0,0.5) 82%, #000 86%, rgba(0,0,0,0.88) 100%), linear-gradient(167deg, rgba(0,0,0,0.8) 0%, #000 31%, rgba(0,0,0,0.85) 58%, #000 77%, rgba(0,0,0,0.78) 100%);
+  --journal-art-letter-ink-take-up-size: 7em 100%, 100% 23em;
+  --journal-art-letter-ink-feather: 0 0 0.6px currentColor, 0.2px 0.3px 1.4px color-mix(in srgb, currentColor 22%, transparent);
   --journal-art-prop-shadow: rgba(0, 0, 0, 0.6);
   --journal-art-prop-lift: drop-shadow(-7px 10px 7px rgba(0, 0, 0, 0.65));
   --journal-art-cover-shade: rgba(0, 0, 0, 0.55);
@@ -936,7 +944,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Entwickler</dt><dd>Novalex Studios</dd>
 <dt>Publisher</dt><dd>Novalex Studios (Eigenvertrieb)</dd>
 <dt>Gegründet / Sitz</dt><dd>2026 · Schweiz</dd>
-<dt>Erscheinungstermin / Status</dt><dd>Playtest jetzt kostenlos auf Steam · Demo am 1. Dez. 2026 · Vollversion 2027</dd>
+<dt>Erscheinungstermin / Status</dt><dd>Playtest jetzt kostenlos auf Steam · Demo am 10. Dez. 2026 · Vollversion 2027</dd>
 <dt>Plattformen</dt><dd>Windows, Linux, macOS</dd>
 <dt>Sprachen</dt><dd>17 Sprachen</dd>
 <dt>Genre</dt><dd>Rundenbasiertes historisches Erzähl- und Überlebensspiel</dd>
@@ -944,7 +952,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/?utm_source=press-kit&amp;utm_content=de">https://store.steampowered.com/app/5504620/</a></dd>
 <dt>itch.io</dt><dd><a href="https://novalex-studios.itch.io/voyage-of-the-damned">https://novalex-studios.itch.io/voyage-of-the-damned</a></dd>
 <dt>YouTube</dt><dd><a href="https://www.youtube.com/@NovalexStudios">https://www.youtube.com/@NovalexStudios</a></dd>
-<dt>Steam Playtest</dt><dd><a href="https://store.steampowered.com/app/5505410/">Steam Playtest</a></dd>
+<dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/">Steam</a></dd>
 </dl>
 </section>
 <section>
@@ -957,7 +965,7 @@ a:hover { color: var(--colors-accent-base); }
 <h2>Über das Spiel</h2>
 <p><strong>Die Schlacht am Ende ist in den Geschichtsbüchern längst verloren. Die sieben Monate davor gehören dir.</strong></p>
 
-<p>1904 schickte Russland seine Kriegsschiffe aus der Ostsee um die halbe Welt in den Krieg gegen Japan. Du führst dieses Geschwader 224 Tage und dreizehn Etappen lang, von Libau bis in die Straße von Tsushima. Vor jeder Etappe liest du die Seekarte, prüfst den Kohlenstand und erfasst die Stimmung der Besatzungen. Dann erteilst du eine einzige Ständige Order und gehst in See. Darauf reagieren das Wetter, die neutralen Häfen und deine eigenen Besatzungen, und die nächste Etappe beginnt mit dem, was davon übrig bleibt.</p>
+<p>1904 schickte Russland seine baltischen Kriegsschiffe um die halbe Welt in den Krieg gegen Japan. Du führst das Zweite Pazifische Geschwader 224 Tage und dreizehn Etappen lang, von der Ostsee bis in die Straße von Tsushima. Vor jeder Etappe liest du die Seekarte, prüfst den Kohlenstand und erfasst die Stimmung der Besatzungen. Dann erteilst du eine Ständige Order und gehst in See. Darauf reagieren das Wetter, die neutralen Häfen und deine eigenen Besatzungen, und die nächste Etappe beginnt mit dem, was übrig bleibt.</p>
 
 <h2>Die Schlacht wird unterwegs entschieden</h2>
 
@@ -965,15 +973,15 @@ a:hover { color: var(--colors-accent-base); }
 
 <h2>Wie es enden kann</h2>
 
-<p>St. Petersburg kann dich ablösen, noch bevor du die Meerenge erreichst. Verlierst du die Schlacht, geht das Geschwader dort unter. Überlebst du die Niederlage, erwartet dich Gefangenschaft oder ein Kriegsgericht. Das Urteil richtet sich danach, wie viele schwere Schiffe du durchgebracht hast.</p>
+<p>St. Petersburg kann dir das Kommando entziehen, noch bevor du die Meerenge erreichst. Verlierst du die Schlacht, geht das Geschwader dort unter. Überlebst du die Niederlage, erwartet dich Gefangenschaft oder ein Kriegsgericht. Das Urteil richtet sich danach, wie viele schwere Schiffe du durchgebracht hast.</p>
 
 <h2>Eine Entscheidung als Beispiel</h2>
 
-<p>Stapelst du Kohle an Deck, kann das Geschwader Dakar erreichen, selbst wenn die Kohlendampfer den Treffpunkt verfehlen. Doch die Decksladung kostet Fahrt und Stabilität, und solange die Ladung an Deck liegt, bezahlen die Männer dafür mit sinkender Moral und wachsender Erschöpfung. Fährst du mit freien Decks, bleiben die Schiffe wendig, aber dann hängt alles davon ab, dass die Kohlendampfer auch wirklich zur Stelle sind.</p>
+<p>Stapelst du Kohle an Deck, kann das Geschwader Dakar erreichen, selbst wenn die Kohlendampfer den Treffpunkt verfehlen. Doch die Decksladung kostet Fahrt und Stabilität, und Tag für Tag, solange sie an Deck liegt, bezahlen die Männer dafür mit sinkender Moral und wachsender Erschöpfung. Fährst du mit freien Decks, bleiben die Schiffe wendig, aber dann hängt alles davon ab, dass die Kohlendampfer auch wirklich zur Stelle sind.</p>
 
 <h2>Für jede Etappe eine Ständige Order</h2>
 
-<p>„Volle Kraft voraus“ oder „Verband halten“. „Geschützexerzieren“ oder „Schonung der Besatzungen“. „Verdunkelt fahren“ oder „Ruhige Überfahrt“. Die Order, die du wählst, gilt bis zur nächsten Etappe. Kohle, Moral, Schießleistung, Bewuchs am Rumpf und Zusammenhalt wirken aufeinander ein: Gerät eines ins Rutschen, zieht es meist auch die anderen mit nach unten. Für die schlimmsten Tage bleiben dir ein paar letzte Mittel, etwa eine Wodkaration oder eine Nachricht, die vor den Mannschaften geheim bleibt. Jedes wirkt nur einmal und ist dann für den Rest der Reise verbraucht.</p>
+<p>„Volle Kraft voraus“ oder „Verband halten“. „Geschützexerzieren“ oder „Schonung der Besatzungen“. „Verdunkelt fahren“ oder „Ruhige Überfahrt“. Die Order, die du wählst, gilt bis zur nächsten Etappe. Kohle, Moral, Schießleistung, Bewuchs am Rumpf und Zusammenhalt wirken aufeinander ein: Gerät eines ins Rutschen, zieht es meist auch die anderen mit nach unten. Für die schlimmsten Tage bleiben dir ein paar letzte Mittel, etwa eine Wodka-Ration oder ein Gottesdienst. Jedes lässt sich ein- oder zweimal einsetzen und ist danach für den Rest der Reise verbraucht.</p>
 
 <p>Jede Reise hat eine Nummer. Gibst du einem Freund deine, erlebt er dasselbe Wetter, dieselben Pannen und dieselben Ereignisse.</p>
 
@@ -983,7 +991,7 @@ a:hover { color: var(--colors-accent-base); }
 
 <h2>Die Briefe des leitenden Ingenieurs</h2>
 
-<p>Jewgeni Politowski, der leitende Ingenieur des Geschwaders, schrieb seiner Frau fast jeden Tag. In diesen Briefen erzählt das Spiel die Reise. Sie enden auf See, kurz vor der Schlacht; er selbst ging bei Tsushima mit dem Flaggschiff Knyaz Suvorov unter.</p>
+<p>Jewgeni Politowski, der leitende Ingenieur des Geschwaders, schrieb seiner Frau fast jeden Tag. Seine Briefe erzählen die Reise. Sie enden auf See, kurz vor der Schlacht; er selbst ging bei Tsushima mit dem Flaggschiff Knyaz Suvorov unter.</p>
 
 <h2>Was historisch ist und wo das Spiel abweicht</h2>
 

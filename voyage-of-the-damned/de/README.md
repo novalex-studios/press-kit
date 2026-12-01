@@ -4,7 +4,7 @@ Rundenbasiertes Erzähl- und Überlebensspiel auf hoher See, 1904–05. Stapelst
 
 **Die Schlacht am Ende ist in den Geschichtsbüchern längst verloren. Die sieben Monate davor gehören dir.**
 
-1904 schickte Russland seine Kriegsschiffe aus der Ostsee um die halbe Welt in den Krieg gegen Japan. Du führst dieses Geschwader 224 Tage und dreizehn Etappen lang, von Libau bis in die Straße von Tsushima. Vor jeder Etappe liest du die Seekarte, prüfst den Kohlenstand und erfasst die Stimmung der Besatzungen. Dann erteilst du eine einzige Ständige Order und gehst in See. Darauf reagieren das Wetter, die neutralen Häfen und deine eigenen Besatzungen, und die nächste Etappe beginnt mit dem, was davon übrig bleibt.
+1904 schickte Russland seine baltischen Kriegsschiffe um die halbe Welt in den Krieg gegen Japan. Du führst das Zweite Pazifische Geschwader 224 Tage und dreizehn Etappen lang, von der Ostsee bis in die Straße von Tsushima. Vor jeder Etappe liest du die Seekarte, prüfst den Kohlenstand und erfasst die Stimmung der Besatzungen. Dann erteilst du eine Ständige Order und gehst in See. Darauf reagieren das Wetter, die neutralen Häfen und deine eigenen Besatzungen, und die nächste Etappe beginnt mit dem, was übrig bleibt.
 
 ## Die Schlacht wird unterwegs entschieden
 
@@ -12,15 +12,15 @@ Es gibt keinen taktischen Kampf. Tsushima ist eine fest vorgegebene Schlüsselsz
 
 ## Wie es enden kann
 
-St. Petersburg kann dich ablösen, noch bevor du die Meerenge erreichst. Verlierst du die Schlacht, geht das Geschwader dort unter. Überlebst du die Niederlage, erwartet dich Gefangenschaft oder ein Kriegsgericht. Das Urteil richtet sich danach, wie viele schwere Schiffe du durchgebracht hast.
+St. Petersburg kann dir das Kommando entziehen, noch bevor du die Meerenge erreichst. Verlierst du die Schlacht, geht das Geschwader dort unter. Überlebst du die Niederlage, erwartet dich Gefangenschaft oder ein Kriegsgericht. Das Urteil richtet sich danach, wie viele schwere Schiffe du durchgebracht hast.
 
 ## Eine Entscheidung als Beispiel
 
-Stapelst du Kohle an Deck, kann das Geschwader Dakar erreichen, selbst wenn die Kohlendampfer den Treffpunkt verfehlen. Doch die Decksladung kostet Fahrt und Stabilität, und solange die Ladung an Deck liegt, bezahlen die Männer dafür mit sinkender Moral und wachsender Erschöpfung. Fährst du mit freien Decks, bleiben die Schiffe wendig, aber dann hängt alles davon ab, dass die Kohlendampfer auch wirklich zur Stelle sind.
+Stapelst du Kohle an Deck, kann das Geschwader Dakar erreichen, selbst wenn die Kohlendampfer den Treffpunkt verfehlen. Doch die Decksladung kostet Fahrt und Stabilität, und Tag für Tag, solange sie an Deck liegt, bezahlen die Männer dafür mit sinkender Moral und wachsender Erschöpfung. Fährst du mit freien Decks, bleiben die Schiffe wendig, aber dann hängt alles davon ab, dass die Kohlendampfer auch wirklich zur Stelle sind.
 
 ## Für jede Etappe eine Ständige Order
 
-„Volle Kraft voraus“ oder „Verband halten“. „Geschützexerzieren“ oder „Schonung der Besatzungen“. „Verdunkelt fahren“ oder „Ruhige Überfahrt“. Die Order, die du wählst, gilt bis zur nächsten Etappe. Kohle, Moral, Schießleistung, Bewuchs am Rumpf und Zusammenhalt wirken aufeinander ein: Gerät eines ins Rutschen, zieht es meist auch die anderen mit nach unten. Für die schlimmsten Tage bleiben dir ein paar letzte Mittel, etwa eine Wodkaration oder eine Nachricht, die vor den Mannschaften geheim bleibt. Jedes wirkt nur einmal und ist dann für den Rest der Reise verbraucht.
+„Volle Kraft voraus“ oder „Verband halten“. „Geschützexerzieren“ oder „Schonung der Besatzungen“. „Verdunkelt fahren“ oder „Ruhige Überfahrt“. Die Order, die du wählst, gilt bis zur nächsten Etappe. Kohle, Moral, Schießleistung, Bewuchs am Rumpf und Zusammenhalt wirken aufeinander ein: Gerät eines ins Rutschen, zieht es meist auch die anderen mit nach unten. Für die schlimmsten Tage bleiben dir ein paar letzte Mittel, etwa eine Wodka-Ration oder ein Gottesdienst. Jedes lässt sich ein- oder zweimal einsetzen und ist danach für den Rest der Reise verbraucht.
 
 Jede Reise hat eine Nummer. Gibst du einem Freund deine, erlebt er dasselbe Wetter, dieselben Pannen und dieselben Ereignisse.
 
@@ -30,7 +30,7 @@ In Tanger kannst du die kleineren Schiffe mit geringerem Tiefgang durch den Suez
 
 ## Die Briefe des leitenden Ingenieurs
 
-Jewgeni Politowski, der leitende Ingenieur des Geschwaders, schrieb seiner Frau fast jeden Tag. In diesen Briefen erzählt das Spiel die Reise. Sie enden auf See, kurz vor der Schlacht; er selbst ging bei Tsushima mit dem Flaggschiff Knyaz Suvorov unter.
+Jewgeni Politowski, der leitende Ingenieur des Geschwaders, schrieb seiner Frau fast jeden Tag. Seine Briefe erzählen die Reise. Sie enden auf See, kurz vor der Schlacht; er selbst ging bei Tsushima mit dem Flaggschiff Knyaz Suvorov unter.
 
 ## Was historisch ist und wo das Spiel abweicht
 

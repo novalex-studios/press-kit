@@ -4,7 +4,7 @@ Uma viagem narrativa de sobrevivência, por turnos, em 1904–1905. Empilha carv
 
 **Nos livros de História, a batalha final já está perdida. Os sete meses que a antecedem são teus.**
 
-Em 1904, a Rússia enviou os navios de guerra do Báltico para o outro lado do mundo para combater o Japão. Comandas essa esquadra durante 224 dias e treze etapas, do Báltico ao Estreito de Tsushima. Antes de cada etapa, lês a carta náutica, as contas do carvão e o moral das guarnições. Depois dás uma única ordem permanente e fazes-te ao mar. O tempo, os portos neutros e as tuas próprias guarnições respondem à sua maneira, e a etapa seguinte começa com o que sobrar.
+Em 1904, a Rússia enviou os navios de guerra do Báltico para o outro lado do mundo para combater o Japão. Comandas a Segunda Esquadra do Pacífico durante 224 dias e treze etapas, do Báltico ao Estreito de Tsushima. Antes de cada etapa, lês a carta náutica, as contas do carvão e o moral das guarnições. Depois dás uma única ordem permanente e fazes-te ao mar. O tempo, os portos neutros e as tuas próprias guarnições respondem à sua maneira, e a etapa seguinte começa com o que sobrar.
 
 ## A batalha decide-se pelo caminho
 
@@ -12,7 +12,7 @@ Não há combate tático. Tsushima é uma sequência guionizada com um punhado d
 
 ## Como pode acabar
 
-São Petersburgo pode destituir-te do comando antes de chegares ao estreito. Se perderes a batalha, a esquadra morre ali. Se sobreviveres à derrota, esperam-te o cativeiro ou o conselho de guerra. O veredicto faz a conta às grandes unidades que trouxeste até ao fim.
+São Petersburgo pode destituir-te do comando antes de chegares ao estreito. Se perderes a batalha, a esquadra morre ali. Se sobreviveres à derrota, esperam-te o cativeiro ou o conselho de guerra. O veredicto conta as grandes unidades que trouxeste até ao fim.
 
 ## Uma decisão, por exemplo
 
@@ -20,7 +20,7 @@ Empilha carvão nos conveses e a esquadra consegue chegar a Dacar mesmo que os c
 
 ## Uma ordem permanente para cada etapa
 
-Toda a força avante ou Seguir de conserva. Exercício de artilharia ou Poupança das guarnições. Navegar às escuras ou Marcha regular. A ordem escolhida vale até à etapa seguinte. Carvão, moral, treino de artilharia, incrustação dos cascos e coesão dependem uns dos outros, e quando um cede tende a arrastar os restantes. Para os piores dias, tens alguns expedientes de último recurso, como uma ração de vodca ou notícias que não chegam à marinhagem. Cada um só se usa uma vez e, depois disso, acabou-se para o resto da viagem.
+Toda a força avante ou Seguir de conserva. Exercício de artilharia ou Poupança das guarnições. Navegar às escuras ou Marcha regular. A ordem escolhida vale até à etapa seguinte. Carvão, moral, treino de artilharia, incrustação dos cascos e coesão dependem uns dos outros, e quando um cede tende a arrastar os restantes. Para os piores dias, tens alguns expedientes de último recurso, como uma ração de vodca ou um ofício religioso. Cada um só serve uma ou duas vezes e, depois disso, acabou-se para o resto da viagem.
 
 Cada viagem tem o seu número. Dá o teu a um amigo e ele terá o mesmo tempo, as mesmas avarias e os mesmos acontecimentos.
 

@@ -156,6 +156,9 @@
   --journal-plate-line: rgba(43, 29, 18, 0.35);
   --journal-plate-card-stock: #efe4c9;
   --journal-plate-newsprint: #e3dccb;
+  --journal-plate-shared-portrait-width: 70%;
+  --journal-plate-codex-width: 85%;
+  --journal-crisis-note-gap: 0.25rem;
   --journal-tracking-latin: normal;
   --journal-tracking-zh: 0.04em;
   --journal-tracking-ja: 0.02em;
@@ -300,9 +303,14 @@
   --journal-art-desk-bleach: saturate(0.62) brightness(1.22) sepia(0.12);
   --journal-art-letter-paper: image-set(url('/images/textures/letter-paper.webp') 1x, url('/images/textures/letter-paper@2x.webp') 2x);
   --journal-art-letter-paper-base: #efe6cf;
-  --journal-art-letter-laid-base: #e9dac0;
+  --journal-art-letter-laid-base: #ebd8ba;
   --journal-art-letter-laid: rgba(90, 70, 40, 0.035);
-  --journal-art-letter-chain: rgba(90, 70, 40, 0.06);
+  --journal-art-letter-chain: rgba(100, 72, 40, 0.06);
+  --journal-art-letter-chain-pitch: 22mm;
+  --journal-art-letter-fibre-coarse-size: 1280px;
+  --journal-art-letter-ink-take-up: linear-gradient(90deg, #000 0%, rgba(0,0,0,0.9) 20%, rgba(0,0,0,0.72) 48%, rgba(0,0,0,0.5) 82%, #000 86%, rgba(0,0,0,0.88) 100%), linear-gradient(167deg, rgba(0,0,0,0.8) 0%, #000 31%, rgba(0,0,0,0.85) 58%, #000 77%, rgba(0,0,0,0.78) 100%);
+  --journal-art-letter-ink-take-up-size: 7em 100%, 100% 23em;
+  --journal-art-letter-ink-feather: 0 0 0.6px currentColor, 0.2px 0.3px 1.4px color-mix(in srgb, currentColor 22%, transparent);
   --journal-art-prop-shadow: rgba(0, 0, 0, 0.6);
   --journal-art-prop-lift: drop-shadow(-7px 10px 7px rgba(0, 0, 0, 0.65));
   --journal-art-cover-shade: rgba(0, 0, 0, 0.55);
@@ -936,7 +944,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Vývojář</dt><dd>Novalex Studios</dd>
 <dt>Vydavatel</dt><dd>Novalex Studios (vydává samo)</dd>
 <dt>Založeno / sídlo</dt><dd>2026 · Švýcarsko</dd>
-<dt>Datum vydání / stav</dt><dd>Playtest už teď zdarma na Steamu · Demo 1. prosince 2026 · Plná verze 2027</dd>
+<dt>Datum vydání / stav</dt><dd>Playtest už teď zdarma na Steamu · Demo 10. prosince 2026 · Plná verze 2027</dd>
 <dt>Platformy</dt><dd>Windows, Linux, macOS</dd>
 <dt>Jazyky</dt><dd>17 jazyků</dd>
 <dt>Žánr</dt><dd>Tahová historická příběhová hra o přežití</dd>
@@ -944,7 +952,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/?utm_source=press-kit&amp;utm_content=cs">https://store.steampowered.com/app/5504620/</a></dd>
 <dt>itch.io</dt><dd><a href="https://novalex-studios.itch.io/voyage-of-the-damned">https://novalex-studios.itch.io/voyage-of-the-damned</a></dd>
 <dt>YouTube</dt><dd><a href="https://www.youtube.com/@NovalexStudios">https://www.youtube.com/@NovalexStudios</a></dd>
-<dt>Steam Playtest</dt><dd><a href="https://store.steampowered.com/app/5505410/">Steam Playtest</a></dd>
+<dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/">Steam</a></dd>
 </dl>
 </section>
 <section>
@@ -957,29 +965,29 @@ a:hover { color: var(--colors-accent-base); }
 <h2>O hře</h2>
 <p><strong>V učebnicích dějepisu je závěrečná bitva dávno prohraná. Sedm měsíců před ní ale patří tobě.</strong></p>
 
-<p>V roce 1904 poslalo Rusko své baltské válečné lodě přes půl světa do války s Japonskem. Tu eskadru povedeš 224 dní a třináct etap, z Baltu až do Cušimského průlivu. Před každou etapou si prohlédneš mapu, zásobu uhlí a morálku posádek. Pak vydáš jediný stálý rozkaz a vypluješ. Odpoví ti počasí, neutrální přístavy i tvé vlastní posádky a další etapa začne s tím, co zbylo.</p>
+<p>V roce 1904 poslalo Rusko své baltské válečné lodě přes půl světa do války s Japonskem. Povedeš 2. tichooceánskou eskadru na plavbě dlouhé 224 dní a 13 etap, z Baltu až do Cušimského průlivu. Před každou etapou si prohlédneš mapu, zásobu uhlí a morálku posádek. Pak vydáš jediný stálý rozkaz a vypluješ. Odpoví ti počasí, neutrální přístavy i tvé vlastní posádky a další etapa začne s tím, co zbylo.</p>
 
 <h2>O bitvě se rozhoduje během plavby</h2>
 
-<p>Taktické boje tu nejsou. Cušima je předem napsaná scéna s hrstkou admirálských rozhodnutí a výsledek určí eskadra, kterou přivedeš. Vyhrává se, nebo prohrává při nakládání uhlí a na kotvištích dávno před průlivem.</p>
+<p>Taktické boje tu nejsou. Cušima je předem napsaná scéna s hrstkou admirálských rozhodnutí a výsledek určí eskadra, kterou přivedeš. Vyhraješ ji, nebo prohraješ při nakládání uhlí a na kotvištích, dávno předtím, než dorazíš k průlivu.</p>
 
 <h2>Jak to může skončit</h2>
 
-<p>Petrohrad tě může zbavit velení dřív, než k průlivu dopluješ. Prohraješ-li bitvu, eskadra tam zahyne. Přežiješ-li porážku, čeká tě zajetí, nebo válečný soud. Do verdiktu se počítají těžké lodě, které provedeš až do konce.</p>
+<p>Petrohrad tě může zbavit velení dřív, než k průlivu dopluješ. Prohraješ-li bitvu, eskadra tam zahyne. Přežiješ-li porážku, čeká tě zajetí, nebo válečný soud. Do verdiktu se počítají těžké lodě, které dovedeš až do konce.</p>
 
-<h2>Například takové rozhodnutí</h2>
+<h2>Ukázka jednoho rozhodnutí</h2>
 
 <p>Nalož uhlí na paluby a eskadra může doplout až do Dakaru, i když se uhelné lodě na smluvené místo nedostaví. Jenže uhlí na palubách bere lodím rychlost i stabilitu a muži to platí morálkou a vyčerpáním každý den, dokud tam leží. Vypluj nalehko a lodě zůstanou obratné, pak ale všechno závisí na tom, jestli uhelné lodě opravdu dorazí.</p>
 
 <h2>Na každou etapu jeden stálý rozkaz</h2>
 
-<p>„Plnou parou vpřed“, nebo „Držet se v řadě“. „Cvičit s děly“, nebo „Šetřit posádky“. „Zatemněná plavba“, nebo „Klidná plavba“. Zvolený rozkaz platí až do další etapy. Uhlí, morálka, dělostřelecký výcvik, obrůstání trupů a soudržnost na sobě navzájem závisí, takže když povolí jedno, obvykle strhne s sebou i ostatní. Na nejhorší dny máš pár krajních řešení, třeba příděl vodky nebo zprávy zatajené před mužstvem. Každé zabere jen jednou a pak už ho po zbytek plavby nemáš.</p>
+<p>„Plnou parou vpřed“, nebo „Držet se v řadě“. „Cvičit s děly“, nebo „Šetřit posádky“. „Zatemněná plavba“, nebo „Klidná plavba“. Zvolený rozkaz platí až do další etapy. Uhlí, morálka, dělostřelecký výcvik, obrůstání trupů a soudržnost na sobě navzájem závisí, takže když povolí jedno, obvykle strhne s sebou i ostatní. Na nejhorší dny máš pár krajních řešení, třeba příděl vodky nebo bohoslužbu. Každé z nich můžeš použít jednou nebo dvakrát a pak už ho do konce plavby nemáš.</p>
 
 <p>Každá plavba má své číslo. Dej ho kamarádovi a ten dostane stejné počasí, poruchy i události.</p>
 
 <h2>Rozhodnutí, která mění trasu</h2>
 
-<p>V Tangeru můžeš poslat menší lodě s mělčím ponorem přes Suez, nebo udržet celou eskadru pohromadě a obeplout mys Dobré naděje. Na Madagaskaru můžeš počkat na Nebogatovovy posily, nebo vyplout bez nich. A na konci si vybereš průliv: Korejský průliv, La Pérouseův, nebo Cugarský.</p>
+<p>V Tangeru můžeš poslat menší lodě s mělčím ponorem přes Suez, nebo udržet celou eskadru pohromadě a obeplout mys Dobré naděje. Na Madagaskaru můžeš počkat na Nebogatovovy posily, nebo vyplout bez nich. A na konci si vybereš průliv: Korejský průliv, La Pérouseův průliv, nebo Cugarský průliv.</p>
 
 <h2>Dopisy hlavního inženýra</h2>
 

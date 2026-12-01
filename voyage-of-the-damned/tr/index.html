@@ -156,6 +156,9 @@
   --journal-plate-line: rgba(43, 29, 18, 0.35);
   --journal-plate-card-stock: #efe4c9;
   --journal-plate-newsprint: #e3dccb;
+  --journal-plate-shared-portrait-width: 70%;
+  --journal-plate-codex-width: 85%;
+  --journal-crisis-note-gap: 0.25rem;
   --journal-tracking-latin: normal;
   --journal-tracking-zh: 0.04em;
   --journal-tracking-ja: 0.02em;
@@ -300,9 +303,14 @@
   --journal-art-desk-bleach: saturate(0.62) brightness(1.22) sepia(0.12);
   --journal-art-letter-paper: image-set(url('/images/textures/letter-paper.webp') 1x, url('/images/textures/letter-paper@2x.webp') 2x);
   --journal-art-letter-paper-base: #efe6cf;
-  --journal-art-letter-laid-base: #e9dac0;
+  --journal-art-letter-laid-base: #ebd8ba;
   --journal-art-letter-laid: rgba(90, 70, 40, 0.035);
-  --journal-art-letter-chain: rgba(90, 70, 40, 0.06);
+  --journal-art-letter-chain: rgba(100, 72, 40, 0.06);
+  --journal-art-letter-chain-pitch: 22mm;
+  --journal-art-letter-fibre-coarse-size: 1280px;
+  --journal-art-letter-ink-take-up: linear-gradient(90deg, #000 0%, rgba(0,0,0,0.9) 20%, rgba(0,0,0,0.72) 48%, rgba(0,0,0,0.5) 82%, #000 86%, rgba(0,0,0,0.88) 100%), linear-gradient(167deg, rgba(0,0,0,0.8) 0%, #000 31%, rgba(0,0,0,0.85) 58%, #000 77%, rgba(0,0,0,0.78) 100%);
+  --journal-art-letter-ink-take-up-size: 7em 100%, 100% 23em;
+  --journal-art-letter-ink-feather: 0 0 0.6px currentColor, 0.2px 0.3px 1.4px color-mix(in srgb, currentColor 22%, transparent);
   --journal-art-prop-shadow: rgba(0, 0, 0, 0.6);
   --journal-art-prop-lift: drop-shadow(-7px 10px 7px rgba(0, 0, 0, 0.65));
   --journal-art-cover-shade: rgba(0, 0, 0, 0.55);
@@ -936,7 +944,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Geliştirici</dt><dd>Novalex Studios</dd>
 <dt>Yayıncı</dt><dd>Novalex Studios (kendi yayını)</dd>
 <dt>Kuruluş / merkez</dt><dd>2026 · İsviçre</dd>
-<dt>Çıkış tarihi / durum</dt><dd>Playtest şimdi Steam'de ücretsiz · Demo 1 Aralık 2026 · Tam sürüm 2027</dd>
+<dt>Çıkış tarihi / durum</dt><dd>Playtest şimdi Steam'de ücretsiz · Demo 10 Aralık 2026 · Tam sürüm 2027</dd>
 <dt>Platformlar</dt><dd>Windows, Linux, macOS</dd>
 <dt>Diller</dt><dd>17 dil</dd>
 <dt>Tür</dt><dd>Sıra tabanlı, tarihî anlatı odaklı hayatta kalma oyunu</dd>
@@ -944,7 +952,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/?utm_source=press-kit&amp;utm_content=tr">https://store.steampowered.com/app/5504620/</a></dd>
 <dt>itch.io</dt><dd><a href="https://novalex-studios.itch.io/voyage-of-the-damned">https://novalex-studios.itch.io/voyage-of-the-damned</a></dd>
 <dt>YouTube</dt><dd><a href="https://www.youtube.com/@NovalexStudios">https://www.youtube.com/@NovalexStudios</a></dd>
-<dt>Steam Playtest</dt><dd><a href="https://store.steampowered.com/app/5505410/">Steam Playtest</a></dd>
+<dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/">Steam</a></dd>
 </dl>
 </section>
 <section>
@@ -955,9 +963,9 @@ a:hover { color: var(--colors-accent-base); }
 </section>
 <section>
 <h2>Oyun hakkında</h2>
-<p><strong>Sondaki muharebe, tarih kitaplarında çoktan kaybedilmiş durumda. Ondan önceki yedi ay ise senin.</strong></p>
+<p><strong>Son muharebe, tarih kitaplarında çoktan kaybedilmiş durumda. Ondan önceki yedi ay ise senin.</strong></p>
 
-<p>1904&#39;te Rusya, Baltık&#39;taki savaş gemilerini Japonya&#39;yla çarpışmak üzere dünyanın yarısını dolaşacak bir yola çıkardı. Baltık&#39;tan Tsushima Boğazı&#39;na kadar 224 gün ve on üç etap boyunca bu filonun komutası sende. Her etaptan önce haritayı, kömür mevcudunu ve mürettebatın ruh hâlini okursun. Sonra tek bir daimî emir verir ve denize açılırsın. Ardından sözü hava, tarafsız limanlar ve kendi mürettebatın alır; bir sonraki etap elde ne kaldıysa onunla başlar.</p>
+<p>1904&#39;te Rusya, Baltık&#39;taki savaş gemilerini Japonya&#39;yla çarpışmak üzere dünyanın yarısını dolaşacak bir yola çıkardı. Baltık&#39;tan Tsushima Boğazı&#39;na kadar 224 gün ve on üç etap boyunca İkinci Pasifik Filosunun komutası sende. Her etaptan önce haritayı, kömür mevcudunu ve mürettebatın ruh hâlini okursun. Sonra tek bir daimî emir verir ve denize açılırsın. Ardından sözü hava, tarafsız limanlar ve kendi mürettebatın alır; bir sonraki etap elde ne kaldıysa onunla başlar.</p>
 
 <h2>Muharebenin kaderi yolda belirlenir</h2>
 
@@ -965,7 +973,7 @@ a:hover { color: var(--colors-accent-base); }
 
 <h2>Yolculuğun olası sonları</h2>
 
-<p>St. Petersburg, sen boğaza varmadan seni görevden alabilir. Muharebeyi kaybedersen filo orada yok olur. Yenilgiden sağ çıkarsan seni esaret ya da divanıharp bekler. Hükmü, boğazdan sağ salim geçirebildiğin zırhlıların sayısı belirler.</p>
+<p>St. Petersburg, sen boğaza varmadan seni görevden alabilir. Muharebeyi kaybedersen filo orada yok olur. Yenilgiden sağ çıkarsan seni esaret ya da divanıharp bekler. Hükmü, sona kadar getirebildiğin zırhlıların sayısı belirler.</p>
 
 <h2>Bir karar örneği</h2>
 
@@ -973,13 +981,13 @@ a:hover { color: var(--colors-accent-base); }
 
 <h2>Her etap için tek bir daimî emir</h2>
 
-<p>“Tam yol ileri” ya da “Bir arada seyir”. “Top talimi” ya da “Mürettebatı kollamak”. “Işıksız seyir” ya da “Ölçülü seyir”. Seçtiğin emir bir sonraki etaba kadar geçerlidir. Kömür, maneviyat, top talimi, karina kirlenmesi ve kenetlenme birbirine bağlıdır; birindeki aksama genellikle diğerlerini de aşağı çeker. En kötü günler için elinde birkaç son tedbir vardır: bir votka tayını ya da koğuşlardan saklanan bir haber gibi. Her biri yalnızca bir kez işe yarar, sonra o yolculuk boyunca bir daha elinde olmaz.</p>
+<p>“Tam Yol İleri” ya da “Bir Arada Seyir”. “Top Talimi” ya da “Mürettebatı Kollamak”. “Işıksız Seyir” ya da “Ölçülü Seyir”. Seçtiğin emir bir sonraki etaba kadar geçerlidir. Kömür, maneviyat, top talimi, karina kirlenmesi ve kenetlenme birbirine bağlıdır; birindeki aksama genellikle diğerlerini de aşağı çeker. En kötü günler için elinde birkaç son tedbir vardır: bir votka tayını ya da bir dinî ayin gibi. Her birini bir ya da iki kez kullanabilirsin; sonra yolculuk boyunca bir daha elinde olmaz.</p>
 
 <p>Her yolculuğun bir numarası vardır. Kendi numaranı bir arkadaşına verirsen o da aynı havayla, aynı arızalarla ve aynı olaylarla karşılaşır.</p>
 
 <h2>Güzergâhı değiştiren seçimler</h2>
 
-<p>Tanca&#39;da daha küçük, su kesimi az olan gemileri Süveyş&#39;ten gönderebilir ya da bütün filoyu bir arada tutup Ümit Burnu&#39;nu dolaşabilirsin. Madagaskar&#39;da Nebogatov&#39;un takviyesini bekleyebilir ya da onsuz yola çıkabilirsin. Sonunda hangi boğazdan geçeceğini sen seçersin: Kore Boğazı, La Pérouse Boğazı ya da Tsugaru Boğazı.</p>
+<p>Tanca&#39;da daha küçük, su çekimi daha az olan gemileri Süveyş&#39;ten gönderebilir ya da bütün filoyu bir arada tutup Ümit Burnu&#39;nu dolaşabilirsin. Madagaskar&#39;da Nebogatov&#39;un takviyesini bekleyebilir ya da onsuz yola çıkabilirsin. Sonunda hangi boğazdan geçeceğini sen seçersin: Kore Boğazı, La Pérouse Boğazı ya da Tsugaru Boğazı.</p>
 
 <h2>Başmühendisin mektupları</h2>
 

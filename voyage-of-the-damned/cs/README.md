@@ -4,29 +4,29 @@ Tahová příběhová hra o přežití na plavbě v letech 1904–1905. Nalož
 
 **V učebnicích dějepisu je závěrečná bitva dávno prohraná. Sedm měsíců před ní ale patří tobě.**
 
-V roce 1904 poslalo Rusko své baltské válečné lodě přes půl světa do války s Japonskem. Tu eskadru povedeš 224 dní a třináct etap, z Baltu až do Cušimského průlivu. Před každou etapou si prohlédneš mapu, zásobu uhlí a morálku posádek. Pak vydáš jediný stálý rozkaz a vypluješ. Odpoví ti počasí, neutrální přístavy i tvé vlastní posádky a další etapa začne s tím, co zbylo.
+V roce 1904 poslalo Rusko své baltské válečné lodě přes půl světa do války s Japonskem. Povedeš 2. tichooceánskou eskadru na plavbě dlouhé 224 dní a 13 etap, z Baltu až do Cušimského průlivu. Před každou etapou si prohlédneš mapu, zásobu uhlí a morálku posádek. Pak vydáš jediný stálý rozkaz a vypluješ. Odpoví ti počasí, neutrální přístavy i tvé vlastní posádky a další etapa začne s tím, co zbylo.
 
 ## O bitvě se rozhoduje během plavby
 
-Taktické boje tu nejsou. Cušima je předem napsaná scéna s hrstkou admirálských rozhodnutí a výsledek určí eskadra, kterou přivedeš. Vyhrává se, nebo prohrává při nakládání uhlí a na kotvištích dávno před průlivem.
+Taktické boje tu nejsou. Cušima je předem napsaná scéna s hrstkou admirálských rozhodnutí a výsledek určí eskadra, kterou přivedeš. Vyhraješ ji, nebo prohraješ při nakládání uhlí a na kotvištích, dávno předtím, než dorazíš k průlivu.
 
 ## Jak to může skončit
 
-Petrohrad tě může zbavit velení dřív, než k průlivu dopluješ. Prohraješ-li bitvu, eskadra tam zahyne. Přežiješ-li porážku, čeká tě zajetí, nebo válečný soud. Do verdiktu se počítají těžké lodě, které provedeš až do konce.
+Petrohrad tě může zbavit velení dřív, než k průlivu dopluješ. Prohraješ-li bitvu, eskadra tam zahyne. Přežiješ-li porážku, čeká tě zajetí, nebo válečný soud. Do verdiktu se počítají těžké lodě, které dovedeš až do konce.
 
-## Například takové rozhodnutí
+## Ukázka jednoho rozhodnutí
 
 Nalož uhlí na paluby a eskadra může doplout až do Dakaru, i když se uhelné lodě na smluvené místo nedostaví. Jenže uhlí na palubách bere lodím rychlost i stabilitu a muži to platí morálkou a vyčerpáním každý den, dokud tam leží. Vypluj nalehko a lodě zůstanou obratné, pak ale všechno závisí na tom, jestli uhelné lodě opravdu dorazí.
 
 ## Na každou etapu jeden stálý rozkaz
 
-„Plnou parou vpřed“, nebo „Držet se v řadě“. „Cvičit s děly“, nebo „Šetřit posádky“. „Zatemněná plavba“, nebo „Klidná plavba“. Zvolený rozkaz platí až do další etapy. Uhlí, morálka, dělostřelecký výcvik, obrůstání trupů a soudržnost na sobě navzájem závisí, takže když povolí jedno, obvykle strhne s sebou i ostatní. Na nejhorší dny máš pár krajních řešení, třeba příděl vodky nebo zprávy zatajené před mužstvem. Každé zabere jen jednou a pak už ho po zbytek plavby nemáš.
+„Plnou parou vpřed“, nebo „Držet se v řadě“. „Cvičit s děly“, nebo „Šetřit posádky“. „Zatemněná plavba“, nebo „Klidná plavba“. Zvolený rozkaz platí až do další etapy. Uhlí, morálka, dělostřelecký výcvik, obrůstání trupů a soudržnost na sobě navzájem závisí, takže když povolí jedno, obvykle strhne s sebou i ostatní. Na nejhorší dny máš pár krajních řešení, třeba příděl vodky nebo bohoslužbu. Každé z nich můžeš použít jednou nebo dvakrát a pak už ho do konce plavby nemáš.
 
 Každá plavba má své číslo. Dej ho kamarádovi a ten dostane stejné počasí, poruchy i události.
 
 ## Rozhodnutí, která mění trasu
 
-V Tangeru můžeš poslat menší lodě s mělčím ponorem přes Suez, nebo udržet celou eskadru pohromadě a obeplout mys Dobré naděje. Na Madagaskaru můžeš počkat na Nebogatovovy posily, nebo vyplout bez nich. A na konci si vybereš průliv: Korejský průliv, La Pérouseův, nebo Cugarský.
+V Tangeru můžeš poslat menší lodě s mělčím ponorem přes Suez, nebo udržet celou eskadru pohromadě a obeplout mys Dobré naděje. Na Madagaskaru můžeš počkat na Nebogatovovy posily, nebo vyplout bez nich. A na konci si vybereš průliv: Korejský průliv, La Pérouseův průliv, nebo Cugarský průliv.
 
 ## Dopisy hlavního inženýra
 

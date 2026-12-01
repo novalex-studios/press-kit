@@ -156,6 +156,9 @@
   --journal-plate-line: rgba(43, 29, 18, 0.35);
   --journal-plate-card-stock: #efe4c9;
   --journal-plate-newsprint: #e3dccb;
+  --journal-plate-shared-portrait-width: 70%;
+  --journal-plate-codex-width: 85%;
+  --journal-crisis-note-gap: 0.25rem;
   --journal-tracking-latin: normal;
   --journal-tracking-zh: 0.04em;
   --journal-tracking-ja: 0.02em;
@@ -300,9 +303,14 @@
   --journal-art-desk-bleach: saturate(0.62) brightness(1.22) sepia(0.12);
   --journal-art-letter-paper: image-set(url('/images/textures/letter-paper.webp') 1x, url('/images/textures/letter-paper@2x.webp') 2x);
   --journal-art-letter-paper-base: #efe6cf;
-  --journal-art-letter-laid-base: #e9dac0;
+  --journal-art-letter-laid-base: #ebd8ba;
   --journal-art-letter-laid: rgba(90, 70, 40, 0.035);
-  --journal-art-letter-chain: rgba(90, 70, 40, 0.06);
+  --journal-art-letter-chain: rgba(100, 72, 40, 0.06);
+  --journal-art-letter-chain-pitch: 22mm;
+  --journal-art-letter-fibre-coarse-size: 1280px;
+  --journal-art-letter-ink-take-up: linear-gradient(90deg, #000 0%, rgba(0,0,0,0.9) 20%, rgba(0,0,0,0.72) 48%, rgba(0,0,0,0.5) 82%, #000 86%, rgba(0,0,0,0.88) 100%), linear-gradient(167deg, rgba(0,0,0,0.8) 0%, #000 31%, rgba(0,0,0,0.85) 58%, #000 77%, rgba(0,0,0,0.78) 100%);
+  --journal-art-letter-ink-take-up-size: 7em 100%, 100% 23em;
+  --journal-art-letter-ink-feather: 0 0 0.6px currentColor, 0.2px 0.3px 1.4px color-mix(in srgb, currentColor 22%, transparent);
   --journal-art-prop-shadow: rgba(0, 0, 0, 0.6);
   --journal-art-prop-lift: drop-shadow(-7px 10px 7px rgba(0, 0, 0, 0.65));
   --journal-art-cover-shade: rgba(0, 0, 0, 0.55);
@@ -936,7 +944,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Sviluppatore</dt><dd>Novalex Studios</dd>
 <dt>Publisher</dt><dd>Novalex Studios (autopubblicato)</dd>
 <dt>Fondazione / sede</dt><dd>2026 · Svizzera</dd>
-<dt>Data di uscita / stato</dt><dd>Playtest gratuito su Steam già disponibile · Demo il 1° dic. 2026 · Versione completa nel 2027</dd>
+<dt>Data di uscita / stato</dt><dd>Playtest gratuito su Steam già disponibile · Demo il 10 dic. 2026 · Versione completa nel 2027</dd>
 <dt>Piattaforme</dt><dd>Windows, Linux, macOS</dd>
 <dt>Lingue</dt><dd>17 lingue</dd>
 <dt>Genere</dt><dd>Gioco narrativo storico di sopravvivenza a turni</dd>
@@ -944,7 +952,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/?utm_source=press-kit&amp;utm_content=it">https://store.steampowered.com/app/5504620/</a></dd>
 <dt>itch.io</dt><dd><a href="https://novalex-studios.itch.io/voyage-of-the-damned">https://novalex-studios.itch.io/voyage-of-the-damned</a></dd>
 <dt>YouTube</dt><dd><a href="https://www.youtube.com/@NovalexStudios">https://www.youtube.com/@NovalexStudios</a></dd>
-<dt>Steam Playtest</dt><dd><a href="https://store.steampowered.com/app/5505410/">Steam Playtest</a></dd>
+<dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/">Steam</a></dd>
 </dl>
 </section>
 <section>
@@ -957,11 +965,11 @@ a:hover { color: var(--colors-accent-base); }
 <h2>Il gioco</h2>
 <p><strong>La battaglia finale è già persa nei libri di storia. I sette mesi che la precedono sono tuoi.</strong></p>
 
-<p>Nel 1904 la Russia spedì le navi da guerra del Baltico a mezzo mondo di distanza per combattere il Giappone. Al comando di quella squadra ci sei tu: 224 giorni e tredici tappe, dal Baltico allo Stretto di Tsushima. Prima di ogni tappa consulti la carta nautica, controlli la scorta di carbone e sondi l&#39;umore degli equipaggi. Poi fissi un ordine permanente e prendi il mare. Il meteo, i porti neutrali e i tuoi stessi equipaggi dicono la loro, e la tappa successiva riparte da ciò che resta.</p>
+<p>Nel 1904 la Russia spedì le navi da guerra del Baltico a mezzo mondo di distanza per combattere il Giappone. Al comando della Seconda Squadra del Pacifico ci sei tu: 224 giorni e tredici tappe, dal Baltico allo Stretto di Tsushima. Prima di ogni tappa consulti la carta nautica, controlli la scorta di carbone e sondi l&#39;umore degli equipaggi. Poi fissi un ordine permanente e prendi il mare. Il meteo, i porti neutrali e i tuoi stessi equipaggi dicono la loro, e la tappa successiva riparte da ciò che resta.</p>
 
 <h2>La battaglia si decide durante la traversata</h2>
 
-<p>Non c&#39;è combattimento tattico. Tsushima è una scena chiave prestabilita, con una manciata di scelte dell&#39;ammiraglio, e a deciderne l&#39;esito è la squadra che porti fin lì. La vinci o la perdi nelle soste per fare carbone e negli ancoraggi, molto prima di arrivare allo stretto.</p>
+<p>Non c&#39;è combattimento tattico. Tsushima è una scena chiave prestabilita, con una manciata di scelte dell&#39;ammiraglio, e a deciderne l&#39;esito è la squadra che porti fin lì. La battaglia la vinci o la perdi nelle soste per fare carbone e negli ancoraggi, molto prima di arrivare allo stretto.</p>
 
 <h2>Come può finire</h2>
 
@@ -973,7 +981,7 @@ a:hover { color: var(--colors-accent-base); }
 
 <h2>Un ordine permanente per ogni tappa</h2>
 
-<p>«Avanti a tutta forza» o «Navigare di conserva». «Esercitazioni al tiro» o «Riguardo agli equipaggi». «Navigazione oscurata» o «Traversata regolare». L&#39;ordine che scegli resta in vigore fino alla tappa successiva. Carbone, morale, addestramento al tiro, incrostazione delle carene e coesione si influenzano a vicenda: quando uno cede, tende a trascinarsi dietro anche gli altri. Per i giorni peggiori hai qualche rimedio estremo, come una razione di vodka o notizie tenute nascoste alla bassa forza. Ognuno funziona una volta sola, poi è perso per il resto del viaggio.</p>
+<p>«Avanti a tutta forza» o «Navigare di conserva». «Esercitazioni al tiro» o «Riguardo agli equipaggi». «Navigazione oscurata» o «Traversata regolare». L&#39;ordine che scegli resta in vigore fino alla tappa successiva. Carbone, morale, addestramento al tiro, incrostazione delle carene e coesione si influenzano a vicenda: quando uno cede, tende a trascinarsi dietro anche gli altri. Per i giorni peggiori hai qualche rimedio estremo, come una razione di vodka o una funzione religiosa. Ciascuno si può usare una o due volte, poi è esaurito per il resto del viaggio.</p>
 
 <p>Ogni viaggio ha un numero. Passa il tuo a un amico e troverà lo stesso meteo, gli stessi guasti e gli stessi eventi.</p>
 

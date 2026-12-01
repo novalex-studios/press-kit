@@ -4,11 +4,11 @@ Un viaje narrativo de supervivencia por turnos, 1904-1905. Amontona carbón en c
 
 **Los libros de historia ya dan la batalla final por perdida. Los siete meses anteriores son tuyos.**
 
-En 1904, Rusia mandó sus buques de guerra del Báltico a recorrer medio mundo para enfrentarse a Japón. Tomas el mando de esa escuadra durante 224 días y trece etapas, del Báltico al estrecho de Tsushima. Antes de cada etapa estudias la carta náutica, las existencias de carbón y el ánimo de las dotaciones. Luego fijas una orden permanente y te haces a la mar. El tiempo, los puertos neutrales y tus propias dotaciones reaccionan a tus decisiones, y la etapa siguiente empieza con lo que quede.
+En 1904, Rusia mandó sus buques de guerra del Báltico a recorrer medio mundo para enfrentarse a Japón. Tomas el mando de la Segunda Escuadra del Pacífico durante 224 días y trece etapas, del Báltico al estrecho de Tsushima. Antes de cada etapa estudias la carta náutica, las existencias de carbón y el ánimo de las dotaciones. Luego fijas una orden permanente y te haces a la mar. El tiempo, los puertos neutrales y tus propias dotaciones reaccionan a tus decisiones, y la etapa siguiente empieza con lo que quede.
 
 ## La batalla se decide por el camino
 
-No hay combate táctico. Tsushima es una escena clave guionizada, con un puñado de decisiones del almirante, y la decide la escuadra que lleves hasta allí. La ganas o la pierdes en las escalas de carboneo y en los fondeaderos, mucho antes de llegar al estrecho.
+No hay combate táctico. Tsushima es una batalla escrita de antemano, con un puñado de decisiones del almirante, y la decide la escuadra que lleves hasta allí. La ganas o la pierdes en las escalas de carboneo y en los fondeaderos, mucho antes de llegar al estrecho.
 
 ## Cómo puede terminar
 
@@ -20,7 +20,7 @@ Amontona carbón en las cubiertas y la escuadra podrá llegar a Dakar aunque los
 
 ## Una orden permanente por etapa
 
-Avante a toda máquina o Navegar en conserva. Ejercicios de artillería o Cuidado de las dotaciones. Navegar a oscuras o Marcha moderada. La orden que elijas rige hasta la etapa siguiente. El carbón, la moral, la instrucción artillera, las incrustaciones del casco y la cohesión se influyen entre sí, de modo que si uno empeora suele arrastrar a los demás. Para los peores días te quedan unos pocos recursos extremos, como una ración de vodka o noticias que se ocultan a la marinería. Cada uno sirve una sola vez y después desaparece para el resto de la travesía.
+«Avante a toda máquina» o «Navegar en conserva». «Ejercicios de artillería» o «Cuidado de las dotaciones». «Navegar a oscuras» o «Marcha moderada». La orden que elijas rige hasta la etapa siguiente. El carbón, la moral, la instrucción artillera, las incrustaciones del casco y la cohesión se influyen entre sí, de modo que si uno empeora suele arrastrar a los demás. Para los peores días te quedan unos pocos remedios extremos, como una ración de vodka o un oficio religioso. Cada uno puede usarse una o dos veces y después desaparece para el resto de la travesía.
 
 Cada travesía tiene un número. Pásale el tuyo a un amigo y tendrá la misma meteorología, las mismas averías y los mismos sucesos.
 

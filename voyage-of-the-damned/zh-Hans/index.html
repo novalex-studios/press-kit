@@ -156,6 +156,9 @@
   --journal-plate-line: rgba(43, 29, 18, 0.35);
   --journal-plate-card-stock: #efe4c9;
   --journal-plate-newsprint: #e3dccb;
+  --journal-plate-shared-portrait-width: 70%;
+  --journal-plate-codex-width: 85%;
+  --journal-crisis-note-gap: 0.25rem;
   --journal-tracking-latin: normal;
   --journal-tracking-zh: 0.04em;
   --journal-tracking-ja: 0.02em;
@@ -300,9 +303,14 @@
   --journal-art-desk-bleach: saturate(0.62) brightness(1.22) sepia(0.12);
   --journal-art-letter-paper: image-set(url('/images/textures/letter-paper.webp') 1x, url('/images/textures/letter-paper@2x.webp') 2x);
   --journal-art-letter-paper-base: #efe6cf;
-  --journal-art-letter-laid-base: #e9dac0;
+  --journal-art-letter-laid-base: #ebd8ba;
   --journal-art-letter-laid: rgba(90, 70, 40, 0.035);
-  --journal-art-letter-chain: rgba(90, 70, 40, 0.06);
+  --journal-art-letter-chain: rgba(100, 72, 40, 0.06);
+  --journal-art-letter-chain-pitch: 22mm;
+  --journal-art-letter-fibre-coarse-size: 1280px;
+  --journal-art-letter-ink-take-up: linear-gradient(90deg, #000 0%, rgba(0,0,0,0.9) 20%, rgba(0,0,0,0.72) 48%, rgba(0,0,0,0.5) 82%, #000 86%, rgba(0,0,0,0.88) 100%), linear-gradient(167deg, rgba(0,0,0,0.8) 0%, #000 31%, rgba(0,0,0,0.85) 58%, #000 77%, rgba(0,0,0,0.78) 100%);
+  --journal-art-letter-ink-take-up-size: 7em 100%, 100% 23em;
+  --journal-art-letter-ink-feather: 0 0 0.6px currentColor, 0.2px 0.3px 1.4px color-mix(in srgb, currentColor 22%, transparent);
   --journal-art-prop-shadow: rgba(0, 0, 0, 0.6);
   --journal-art-prop-lift: drop-shadow(-7px 10px 7px rgba(0, 0, 0, 0.65));
   --journal-art-cover-shade: rgba(0, 0, 0, 0.55);
@@ -936,7 +944,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>开发商</dt><dd>Novalex Studios</dd>
 <dt>发行商</dt><dd>Novalex Studios（自主发行）</dd>
 <dt>成立时间／所在地</dt><dd>2026年·瑞士</dd>
-<dt>发售日期／状态</dt><dd>Steam 免费游玩测试进行中 · 试玩版 2026年12月1日 · 正式版 2027年</dd>
+<dt>发售日期／状态</dt><dd>Steam 免费游玩测试进行中 · 试玩版 2026年12月10日 · 正式版 2027年</dd>
 <dt>平台</dt><dd>Windows、Linux、macOS</dd>
 <dt>语言</dt><dd>17种语言</dd>
 <dt>类型</dt><dd>回合制历史叙事生存游戏</dd>
@@ -944,7 +952,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/?utm_source=press-kit&amp;utm_content=zh-Hans">https://store.steampowered.com/app/5504620/</a></dd>
 <dt>itch.io</dt><dd><a href="https://novalex-studios.itch.io/voyage-of-the-damned">https://novalex-studios.itch.io/voyage-of-the-damned</a></dd>
 <dt>YouTube</dt><dd><a href="https://www.youtube.com/@NovalexStudios">https://www.youtube.com/@NovalexStudios</a></dd>
-<dt>Steam Playtest</dt><dd><a href="https://store.steampowered.com/app/5505410/">Steam Playtest</a></dd>
+<dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/">Steam</a></dd>
 </dl>
 </section>
 <section>
@@ -957,7 +965,7 @@ a:hover { color: var(--colors-accent-base); }
 <h2>关于游戏</h2>
 <p><strong>远航尽头的那场海战，史书早已写下败局；而此前的七个月，由你执掌。</strong></p>
 
-<p>1904年，俄国把波罗的海的军舰派往半个地球之外，去和日本交战。你将统率这支分舰队，从波罗的海直抵对马海峡，历时224天，走完十三个航段。每个航段出发前，你查看海图、煤炭存量和各舰士气，然后选定一道常令，起航出海。天气、中立港口和你自己的舰员都会作出回应，下一个航段，便从余下的家底开始。</p>
+<p>1904年，俄国把波罗的海的军舰派往半个地球之外，去和日本交战。你将统率第二太平洋分舰队，从波罗的海直抵对马海峡，历时224天，走完十三个航段。每个航段出发前，你查看海图、煤炭存量和各舰士气，然后选定一道常令，起航出海。天气、中立港口和你自己的舰员都会作出回应，下一个航段，便从余下的家底开始。</p>
 
 <h2>胜负，早在途中便已注定</h2>
 
@@ -973,7 +981,7 @@ a:hover { color: var(--colors-accent-base); }
 
 <h2>每个航段，一道常令</h2>
 
-<p>全速前进，还是保持队形？炮术操演，还是体恤船员？潜行航渡，还是稳步航行？你选定的常令一直生效到下一航段。煤炭、士气、炮术操练、船底附着与凝聚力彼此牵制，一项下滑，往往会拖累其余各项。到了最难熬的日子，你手里还有几样万不得已的手段，比如一份伏特加配给，或是一条瞒着普通水兵的消息。每样手段只能用一次，用过之后，本次远航便再也没有了。</p>
+<p>全速前进，还是保持队形？炮术操演，还是体恤船员？潜行航渡，还是稳步航行？你选定的常令一直生效到下一航段。煤炭、士气、炮术操练、船底附着与凝聚力彼此牵制，一项下滑，往往会拖累其余各项。到了最难熬的日子，你手里还有几样万不得已的手段，比如伏特加配给，或是一场祈祷仪式。每样手段只能用上一两次，用完之后，本次远航便再也没有了。</p>
 
 <p>每次远航都有一个军令编号。把你的编号告诉朋友，对方遇上的天气、故障与事件便和你分毫不差。</p>
 

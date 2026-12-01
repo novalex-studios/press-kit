@@ -4,7 +4,7 @@ A turn-based narrative survival voyage, 1904–05. Pile coal on the decks and yo
 
 **The battle at the end is already lost in the history books. The seven months before it are yours.**
 
-In 1904 Russia sent its Baltic warships halfway round the world to fight Japan. You command that squadron for 224 days and thirteen legs, from the Baltic to the Strait of Tsushima. Before each leg you read the chart, the coal figure and the mood of the crews. Then you set one standing order and put to sea. The weather, the neutral ports and your own crews answer, and the next leg starts from whatever is left.
+In 1904 Russia sent its Baltic warships halfway round the world to fight Japan. You command the Second Pacific Squadron for 224 days and thirteen legs, from the Baltic to the Strait of Tsushima. Before each leg you read the chart, the coal figure and the mood of the crews. Then you set one standing order and put to sea. The weather, the neutral ports and your own crews answer, and the next leg starts from whatever is left.
 
 ## The battle is decided on the way
 
@@ -20,7 +20,7 @@ Pile coal on the decks and the squadron can reach Dakar even if the colliers mis
 
 ## One standing order for each leg
 
-Press On or Keep Station. Exercise the Guns or Husband the Crews. Run Dark or Steady Passage. The order you pick holds until the next leg. Coal, morale, gunnery training, hull fouling and cohesion pull on one another, so a slip in one tends to drag the others down. For the worst days you have a few last resorts, such as a vodka ration or news kept from the lower decks. Each one works once, and then it's gone for the voyage.
+Press On or Keep Station. Exercise the Guns or Husband the Crews. Run Dark or Steady Passage. The order you pick holds until the next leg. Coal, morale, gunnery training, hull fouling and cohesion pull on one another, so a slip in one tends to drag the others down. For the worst days you have a few last resorts, such as a vodka ration or a divine service. Each can be used once or twice, and then it's gone for the voyage.
 
 Every voyage has a number. Give a friend yours, and they get the same weather, breakdowns and events.
 

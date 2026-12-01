@@ -156,6 +156,9 @@
   --journal-plate-line: rgba(43, 29, 18, 0.35);
   --journal-plate-card-stock: #efe4c9;
   --journal-plate-newsprint: #e3dccb;
+  --journal-plate-shared-portrait-width: 70%;
+  --journal-plate-codex-width: 85%;
+  --journal-crisis-note-gap: 0.25rem;
   --journal-tracking-latin: normal;
   --journal-tracking-zh: 0.04em;
   --journal-tracking-ja: 0.02em;
@@ -300,9 +303,14 @@
   --journal-art-desk-bleach: saturate(0.62) brightness(1.22) sepia(0.12);
   --journal-art-letter-paper: image-set(url('/images/textures/letter-paper.webp') 1x, url('/images/textures/letter-paper@2x.webp') 2x);
   --journal-art-letter-paper-base: #efe6cf;
-  --journal-art-letter-laid-base: #e9dac0;
+  --journal-art-letter-laid-base: #ebd8ba;
   --journal-art-letter-laid: rgba(90, 70, 40, 0.035);
-  --journal-art-letter-chain: rgba(90, 70, 40, 0.06);
+  --journal-art-letter-chain: rgba(100, 72, 40, 0.06);
+  --journal-art-letter-chain-pitch: 22mm;
+  --journal-art-letter-fibre-coarse-size: 1280px;
+  --journal-art-letter-ink-take-up: linear-gradient(90deg, #000 0%, rgba(0,0,0,0.9) 20%, rgba(0,0,0,0.72) 48%, rgba(0,0,0,0.5) 82%, #000 86%, rgba(0,0,0,0.88) 100%), linear-gradient(167deg, rgba(0,0,0,0.8) 0%, #000 31%, rgba(0,0,0,0.85) 58%, #000 77%, rgba(0,0,0,0.78) 100%);
+  --journal-art-letter-ink-take-up-size: 7em 100%, 100% 23em;
+  --journal-art-letter-ink-feather: 0 0 0.6px currentColor, 0.2px 0.3px 1.4px color-mix(in srgb, currentColor 22%, transparent);
   --journal-art-prop-shadow: rgba(0, 0, 0, 0.6);
   --journal-art-prop-lift: drop-shadow(-7px 10px 7px rgba(0, 0, 0, 0.65));
   --journal-art-cover-shade: rgba(0, 0, 0, 0.55);
@@ -936,7 +944,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Deweloper</dt><dd>Novalex Studios</dd>
 <dt>Wydawca</dt><dd>Novalex Studios (samodzielne wydanie)</dd>
 <dt>Założenie / siedziba</dt><dd>2026 · Szwajcaria</dd>
-<dt>Data premiery / status</dt><dd>Playtest już dostępny za darmo w serwisie Steam · Demo 1 grudnia 2026 · Pełna wersja 2027</dd>
+<dt>Data premiery / status</dt><dd>Playtest już dostępny za darmo w serwisie Steam · Demo 10 grudnia 2026 · Pełna wersja 2027</dd>
 <dt>Platformy</dt><dd>Windows, Linux, macOS</dd>
 <dt>Języki</dt><dd>17 języków</dd>
 <dt>Gatunek</dt><dd>Turowa historyczna narracyjna gra o przetrwaniu</dd>
@@ -944,7 +952,7 @@ a:hover { color: var(--colors-accent-base); }
 <dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/?utm_source=press-kit&amp;utm_content=pl">https://store.steampowered.com/app/5504620/</a></dd>
 <dt>itch.io</dt><dd><a href="https://novalex-studios.itch.io/voyage-of-the-damned">https://novalex-studios.itch.io/voyage-of-the-damned</a></dd>
 <dt>YouTube</dt><dd><a href="https://www.youtube.com/@NovalexStudios">https://www.youtube.com/@NovalexStudios</a></dd>
-<dt>Steam Playtest</dt><dd><a href="https://store.steampowered.com/app/5505410/">Steam Playtest</a></dd>
+<dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5504620/">Steam</a></dd>
 </dl>
 </section>
 <section>
@@ -955,43 +963,43 @@ a:hover { color: var(--colors-accent-base); }
 </section>
 <section>
 <h2>O grze</h2>
-<p><strong>Bitwę, która czeka na końcu, podręczniki historii dawno spisały na straty. Siedem miesięcy przed nią należy do ciebie.</strong></p>
+<p><strong>W podręcznikach historii bitwa, która czeka na końcu, jest już przegrana. Ale siedem miesięcy przed nią należy do ciebie.</strong></p>
 
-<p>W 1904 roku Rosja posłała swoje okręty z Bałtyku przez pół świata na wojnę z Japonią. Dowodzisz tą eskadrą przez 224 dni i trzynaście etapów, od Bałtyku po Cieśninę Cuszimską. Przed każdym etapem sprawdzasz mapę morską, zapas węgla i nastrój na okrętach. Potem wydajesz jeden rozkaz stały i wychodzisz w morze. Odpowiadają na niego pogoda, neutralne porty i twoje własne załogi, a kolejny etap zaczynasz z tym, co zostało.</p>
+<p>W 1904 roku Rosja wysłała swoje okręty z Bałtyku przez pół świata, by stoczyły wojnę z Japonią. Przez 224 dni i trzynaście etapów dowodzisz Drugą Eskadrą Oceanu Spokojnego, od Bałtyku aż po Cieśninę Cuszimską. Przed każdym etapem studiujesz mapę morską, zapas węgla i morale załóg. Potem wydajesz jeden rozkaz stały i wychodzisz w morze. Pogoda, neutralne porty i twoje własne załogi mają w tej sprawie swoje zdanie, a następny etap zaczynasz z tym, co zostało.</p>
 
 <h2>Bitwa rozstrzyga się po drodze</h2>
 
-<p>Nie ma tu walki taktycznej. Cuszima to fabularna scena kulminacyjna z kilkoma decyzjami admirała, a o jej wyniku przesądza eskadra, którą przyprowadzisz. Wygrywasz ją albo przegrywasz na postojach węglowych i kotwicowiskach, długo zanim dotrzesz do cieśniny.</p>
+<p>Nie ma tu walki taktycznej. Cuszima to napisana z góry scena kulminacyjna, w której jako admirał podejmujesz kilka decyzji, a o jej wyniku przesądza eskadra, którą przyprowadzisz. Bitwę wygrywasz albo przegrywasz na postojach węglowych i kotwicowiskach, na długo przed cieśniną.</p>
 
-<h2>Jak to może się skończyć</h2>
+<h2>Jak może się to skończyć</h2>
 
-<p>Petersburg może odebrać ci dowództwo, zanim dotrzesz do cieśniny. Jeśli przegrasz bitwę, eskadra znajdzie tam swój koniec. Jeśli przeżyjesz klęskę, czeka cię niewola albo sąd wojenny. W werdykcie liczą się pancerniki, które przeprowadzisz do celu.</p>
+<p>Petersburg może odebrać ci dowództwo, zanim dotrzesz do cieśniny. Jeśli przegrasz bitwę, eskadra tam zginie. Jeśli przeżyjesz klęskę, czeka cię niewola albo sąd wojenny. O werdykcie decyduje liczba pancerników, które udało ci się przeprowadzić.</p>
 
 <h2>Przykładowa decyzja</h2>
 
-<p>Załaduj węgiel na pokłady, a eskadra może dotrzeć do Dakaru, nawet jeśli węglowce nie stawią się na spotkanie. Ładunek pokładowy kosztuje jednak szybkość i stateczność, a ludziom każdego dnia ubywa morale i sił, dopóki węgiel zalega na pokładach. Płyń bez dodatkowego ładunku, a okręty zachowają zwrotność, tyle że wtedy wszystko zależy od tego, czy węglowce się zjawią.</p>
+<p>Załaduj węgiel na pokłady, a eskadra może dotrzeć do Dakaru, nawet jeśli węglowce nie stawią się w punkcie spotkania. Tyle że węgiel na pokładzie odbiera okrętom szybkość i stateczność, a ludzie płacą za niego morale i siłami każdego dnia, dopóki tam leży. Wypłyń na lekko, a okręty zachowają zwrotność, tylko że wtedy wszystko zależy od tego, czy węglowce się zjawią.</p>
 
 <h2>Jeden rozkaz stały na każdy etap</h2>
 
-<p>„Cała naprzód” albo „Trzymać szyk”. „Ćwiczenia artyleryjskie” albo „Oszczędzanie załóg”. „Zaciemnienie” albo „Równy marsz”. Wybrany rozkaz obowiązuje aż do następnego etapu. Węgiel, morale, wyszkolenie artyleryjskie, obrastanie kadłubów i zwartość wpływają na siebie nawzajem, więc kłopoty na jednym polu zwykle pociągają za sobą pozostałe. Na najgorsze dni masz kilka środków zaradczych na ostateczność, takich jak przydział wódki czy zatajanie wieści przed kubrykami. Każdy działa tylko raz, a potem przepada do końca rejsu.</p>
+<p>„Cała naprzód” albo „Trzymać szyk”. „Ćwiczenia artyleryjskie” albo „Oszczędzanie załóg”. „Zaciemnienie” albo „Równy marsz”. Wybrany rozkaz obowiązuje aż do następnego etapu. Węgiel, morale, wyszkolenie artyleryjskie, obrastanie kadłubów i zwartość zależą od siebie nawzajem, więc gdy jedno zaczyna siadać, zwykle pociąga za sobą resztę. Na najgorsze dni zostaje ci kilka środków zaradczych na ostateczność, na przykład racja wódki albo nabożeństwo. Każdego z nich można użyć raz lub dwa razy, a potem przepada do końca wyprawy.</p>
 
-<p>Każda wyprawa ma swój numer. Podaj go znajomemu, a dostanie tę samą pogodę, te same awarie i te same wydarzenia.</p>
+<p>Każda wyprawa ma swój numer. Podaj go znajomemu, a trafi na tę samą pogodę, te same awarie i te same wydarzenia.</p>
 
 <h2>Wybory, które zmieniają trasę</h2>
 
-<p>W Tangerze możesz wysłać mniejsze okręty o płytszym zanurzeniu przez Kanał Sueski albo nie rozdzielać eskadry i poprowadzić ją wokół Przylądka Dobrej Nadziei. Na Madagaskarze możesz zaczekać na posiłki Niebogatowa albo wypłynąć bez nich. Na koniec wybierasz cieśninę: Koreańską, La Pérouse’a albo Tsugaru.</p>
+<p>W Tangerze możesz posłać mniejsze okręty o płytszym zanurzeniu przez Kanał Sueski albo poprowadzić całą eskadrę razem wokół Przylądka Dobrej Nadziei. Na Madagaskarze możesz zaczekać na posiłki Niebogatowa albo wyruszyć bez nich. Na koniec wybierasz cieśninę: Koreańską, La Pérouse’a albo Tsugaru.</p>
 
 <h2>Listy głównego mechanika</h2>
 
-<p>Jewgienij Politowski, główny mechanik eskadry, pisał do żony niemal codziennie. To jego listy opowiadają historię rejsu. Urywają się na morzu, na krótko przed bitwą, a on sam zginął pod Cuszimą wraz z okrętem flagowym Knyaz Suvorov.</p>
+<p>Jewgienij Politowski, główny mechanik eskadry, pisał do żony niemal codziennie. To jego listy opowiadają o rejsie. Urywają się na morzu, krótko przed bitwą, a on sam zginął pod Cuszimą razem z okrętem flagowym Knyaz Suvorov.</p>
 
-<h2>Historia i miejsca, w których gra od niej odchodzi</h2>
+<h2>Historia i odstępstwa od niej</h2>
 
-<p>Trasa, okręty, daty i katastrofy są historyczne: noc na Ławicy Dogger, długie oczekiwanie u wybrzeży Madagaskaru, doganianie eskadry przez stare okręty Niebogatowa u brzegów Indochin. Każde wydarzenie fabularne ma oznaczenie: historyczne, prawdopodobne albo kontrfaktyczne, a każde historyczne podaje swoje źródła. Ilustracje okrętów pochodzą z książek i fotografii z epoki; wszystkie należą do domeny publicznej, a w grze podano ich źródła.</p>
+<p>Trasa, okręty, daty i katastrofy są historyczne: noc na Ławicy Dogger, długie oczekiwanie u wybrzeży Madagaskaru, stare okręty Niebogatowa doganiające eskadrę u brzegów Indochin. Każde wydarzenie fabularne ma oznaczenie: historyczne, prawdopodobne albo kontrfaktyczne, a przy każdym historycznym podano źródła. Ilustracje okrętów pochodzą z książek i fotografii z epoki. Wszystkie należą do domeny publicznej, a w grze podano ich pochodzenie.</p>
 
 <h2>Podziękowania</h2>
 
-<p>Tytuł gry zaczerpnięto z filmu Drachinifela <em>The Russian 2nd Pacific Squadron - Voyage of the Damned</em>, który przybliżył tę historię współczesnym widzom. Film jest bezpłatnie dostępny na YouTube.</p>
+<p>Tytuł gry pochodzi od filmu Drachinifela <em>The Russian 2nd Pacific Squadron - Voyage of the Damned</em>, dzięki któremu ta historia trafiła do współczesnych odbiorców. Film można obejrzeć za darmo na YouTube.</p>
 <ul class="pk-credit-links">
 <li><a href="https://www.youtube.com/watch?v=9Mdi_Fh9_Ag" rel="noopener noreferrer">The Russian 2nd Pacific Squadron - Voyage of the Damned (Drachinifel, YouTube)</a></li>
 </ul>
